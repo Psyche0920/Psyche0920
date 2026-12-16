@@ -3,16 +3,16 @@
 <picture><source media="(max-width: 700px)" srcset="assets/hero-mobile-c90b8983be.svg"><img src="assets/hero-0e50e766ed.svg" width="100%" alt="Weijia Han · Applied AI and full-stack engineering · Heilbronn, Germany" /></picture>
 
 <p>
-<a href="mailto:hanweijia.ann@outlook.com"><img src="assets/email-77b78dd14b.svg" height="33" alt="Email Weijia Han" /></a>
-<a href="https://www.linkedin.com/in/weijia-han-6162581b5/"><img src="assets/linkedin-9a3fbe660e.svg" height="33" alt="LinkedIn" /></a>
-<a href="https://www.youtube.com/watch?v=Vg15X5R_-MA"><img src="assets/goalcoach-link-dd623a77eb.svg" height="33" alt="Watch the GoalCoach demo on YouTube" /></a>
+<a href="mailto:hanweijia.ann@outlook.com"><img src="assets/email-77b78dd14b.svg" height="28" alt="Email Weijia Han" /></a>
+<a href="https://www.linkedin.com/in/weijia-han-6162581b5/"><img src="assets/linkedin-9a3fbe660e.svg" height="28" alt="LinkedIn" /></a>
+<a href="https://www.youtube.com/watch?v=Vg15X5R_-MA"><img src="assets/goalcoach-link-dd623a77eb.svg" height="28" alt="Watch the GoalCoach demo on YouTube" /></a>
 </p>
 
 **[Projects](#selected-projects) · [Notes](#engineering-notes) · [Toolkit](#toolkit) · [About](#about) · [Activity](#activity)**
 
 </div>
 
-I’m **Weijia Han**, a developer based in **Heilbronn, Germany**. I build AI learning tools, forecasting models and scheduling systems. My earlier work spans product delivery at Huawei, team leadership at BIGO and multilingual projects at UNOV/UNODC.
+I’m **Weijia Han**. I build AI tutors, forecasting models and scheduling software. My background spans product delivery at Huawei, team leadership at BIGO and multilingual projects at UNOV/UNODC.
 
 ## Selected projects
 
@@ -20,25 +20,25 @@ I’m **Weijia Han**, a developer based in **Heilbronn, Germany**. I build AI le
 <tr>
 <td width="50%" valign="top">
 <a href="https://www.youtube.com/watch?v=Vg15X5R_-MA"><picture><source media="(max-width: 700px)" srcset="assets/project-goalcoach-mobile-144efb1df2.svg"><img src="assets/project-goalcoach-cb96ffd4af.svg" width="100%" alt="GoalCoach · Adaptive Chinese tutor · PydanticAI, FastAPI and SQLite" /></picture></a>
-<p>I led the <strong>GoalCoach</strong> team and built the learning loop. When a learner repeats a mistake, the tutor changes the exercise.</p>
-<p align="center"><strong><a href="https://www.youtube.com/watch?v=Vg15X5R_-MA">Demo</a> · <a href="https://goalcoach.ai.studio/">Website</a> · <a href="https://github.com/Psyche0920/GoalCoach">Code</a> · <a href="https://github.com/Psyche0920/GoalCoach/blob/main/tests/integration/test_remediation_loop.py">Tests</a></strong></p>
+<p>I led the <strong>GoalCoach</strong> team and built a tutor that adapts to repeated mistakes.</p>
+<p align="center"><strong><a href="https://www.youtube.com/watch?v=Vg15X5R_-MA">Demo</a> · <a href="https://github.com/Psyche0920/GoalCoach">Code</a></strong></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Psyche0920/Data-Track#readme"><picture><source media="(max-width: 700px)" srcset="assets/project-kaufland-mobile-a227009b7a.svg"><img src="assets/project-kaufland-075e4c6612.svg" width="100%" alt="Kaufland · Retail demand forecasting · scikit-learn, SHAP and Streamlit" /></picture></a>
-<p>I built a <strong>Kaufland</strong> dashboard to compare shared and store-specific forecasts. The public demo uses synthetic data.</p>
-<p align="center"><strong><a href="https://github.com/Psyche0920/Data-Track#readme">Video</a> · <a href="https://github.com/Psyche0920/Data-Track#how-i-evaluated-the-models">Methods</a> · <a href="https://github.com/Psyche0920/Data-Track#public-code">Code</a></strong></p>
+<p>I compared shared and local <strong>Kaufland</strong> forecasts in Streamlit. The demo uses synthetic data.</p>
+<p align="center"><strong><a href="https://github.com/Psyche0920/Data-Track#readme">Video</a> · <a href="https://github.com/Psyche0920/Data-Track#how-i-evaluated-the-models">Methods</a></strong></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Psyche0920/PastPort#experience"><picture><source media="(max-width: 700px)" srcset="assets/project-pastport-mobile-f9c5dac8da.svg"><img src="assets/project-pastport-bf469d8773.svg" width="100%" alt="PastPort · Interactive 3D heritage · LangGraph, Python and JavaScript" /></picture></a>
-<p>I led the <strong>PastPort</strong> team and built a framework that turns historical sources into playable 3D stories with traceable references.</p>
-<p align="center"><strong><a href="https://drive.google.com/file/d/1m5JBXLTCtL9ITxiZJSNey-Ev8xvFqccy/view">Demo</a> · <a href="https://github.com/Psyche0920/PastPort">Code</a> · <a href="https://github.com/Psyche0920/PastPort/blob/main/packages/evidence-sdk/src/pastport_evidence/workflow/graph.py">Workflow</a></strong></p>
+<p>I led <strong>PastPort</strong> and built the framework that turns historical sources into 3D stories.</p>
+<p align="center"><strong><a href="https://drive.google.com/file/d/1m5JBXLTCtL9ITxiZJSNey-Ev8xvFqccy/view">Demo</a> · <a href="https://github.com/Psyche0920/PastPort">Code</a></strong></p>
 </td>
 <td width="50%" valign="top">
 <a href="PLANBAR.md"><picture><source media="(max-width: 700px)" srcset="assets/project-planbar-mobile-bbe3cfa871.svg"><img src="assets/project-planbar-41f52e0f64.svg" width="100%" alt="Planbar · School timetabling · OR-Tools, Node.js and SQLite" /></picture></a>
-<p>I built scheduling and substitute approvals for <strong>Planbar</strong>. Our team placed second at KI Hackathon Heilbronn.</p>
-<p align="center"><strong><a href="PLANBAR.md">Case study</a> · <a href="PLANBAR.md#how-a-class-gets-on-the-timetable">Architecture</a></strong></p>
+<p>I built <strong>Planbar</strong>’s scheduling and cover workflows. We placed second at KI Hackathon Heilbronn.</p>
+<p align="center"><strong><a href="PLANBAR.md">Case study</a> · <a href="PLANBAR.md#how-a-class-gets-on-the-timetable">Flow</a></strong></p>
 </td>
 </tr>
 </table>
@@ -56,7 +56,7 @@ I led the LEVEL3 AI Engineering team from scoping to demo. A learner can finish 
 | A session ends | SQLite stores progress and error history so the next lesson can pick up where the learner stopped. |
 | The learner recalls the concept over time | The progress tracker requires four successful spaced recalls, evidence on three distinct days and an average review quality of at least 80% to mark mastery. |
 
-[Progress rules](https://github.com/Psyche0920/GoalCoach/blob/main/src/goalcoach/application/progress_reducer.py) · [Session persistence tests](https://github.com/Psyche0920/GoalCoach/blob/main/tests/integration/test_closed_loop.py)
+[Website](https://goalcoach.ai.studio/) · [Learning loop tests](https://github.com/Psyche0920/GoalCoach/blob/main/tests/integration/test_remediation_loop.py) · [Progress rules](https://github.com/Psyche0920/GoalCoach/blob/main/src/goalcoach/application/progress_reducer.py) · [Session persistence tests](https://github.com/Psyche0920/GoalCoach/blob/main/tests/integration/test_closed_loop.py)
 
 </details>
 
@@ -72,7 +72,7 @@ In this five-week LEVEL3 Data Science project, I backtested both approaches on t
 | Replenish a store | Compared a shared model with separate store–product models for three days ahead. |
 | Decide when to retrain | Monitored drift with Wasserstein distance and compared retraining schedules. |
 
-[Public methods and video](https://github.com/Psyche0920/Data-Track) · [Public Parquet profiler](https://github.com/Psyche0920/Data-Track/blob/main/read_parquet.py)
+[Methods and video](https://github.com/Psyche0920/Data-Track) · [Public code](https://github.com/Psyche0920/Data-Track#public-code) · [Public Parquet profiler](https://github.com/Psyche0920/Data-Track/blob/main/read_parquet.py)
 
 **Kaufland data is confidential and excluded.** The original notebooks, trained models, forecasts and dashboard remain private. The public video uses only synthetic data.
 
@@ -85,12 +85,14 @@ In our KÖK&KOD finalist demo, players compare a source photograph with an alter
 
 The LangGraph workflow records each completed stage in SQLite. Reviewers can trace evidence and recover interrupted runs.
 
-[Explore the scenes](https://github.com/Psyche0920/PastPort#experience) · [Browse releases](https://github.com/Psyche0920/PastPort/releases)
+[LangGraph workflow](https://github.com/Psyche0920/PastPort/blob/main/packages/evidence-sdk/src/pastport_evidence/workflow/graph.py) · [Explore the scenes](https://github.com/Psyche0920/PastPort#experience) · [Browse releases](https://github.com/Psyche0920/PastPort/releases)
 
 </details>
 
 <details>
 <summary><strong>Planbar</strong> · What happens when a teacher calls in sick?</summary>
+
+Our team placed second at KI Hackathon Heilbronn with this prototype for language schools.
 
 | Stage | Responsibility |
 | --- | --- |

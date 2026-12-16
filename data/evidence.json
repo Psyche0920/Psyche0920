@@ -1,39 +1,44 @@
 {
-  "captured": "2026-11-11",
+  "captured": "2026-12-16",
   "sources": [
     "https://api.github.com/users/Psyche0920",
     "https://api.github.com/users/Psyche0920/repos",
     "https://github.com/users/Psyche0920/contributions"
   ],
-  "public_repositories": 15,
-  "yearly_contributions": 388,
+  "public_repositories": 16,
+  "yearly_contributions": 403,
   "followers": 12,
-  "radar_unit": "number of linked projects, not a skill score",
+  "radar_unit": "distinct projects per area",
   "radar": [
     {
-      "label": "AI workflows",
+      "label": "Applied AI",
       "projects": [
-        "GoalCoach",
-        "PastPort"
-      ],
-      "count": 2
-    },
-    {
-      "label": "Backend & state",
-      "projects": [
+        "Planbar",
         "GoalCoach",
         "PastPort",
-        "To-Do"
+        "RAG-against-the-machine",
+        "Python_callmemaybe"
+      ],
+      "count": 5
+    },
+    {
+      "label": "Data & optimization",
+      "projects": [
+        "Data-Track",
+        "Planbar",
+        "Python-fly_in"
       ],
       "count": 3
     },
     {
-      "label": "RAG & tool calling",
+      "label": "Backend & state",
       "projects": [
-        "RAG-against-the-machine",
-        "Python_callmemaybe"
+        "Planbar",
+        "GoalCoach",
+        "PastPort",
+        "To-Do"
       ],
-      "count": 2
+      "count": 4
     },
     {
       "label": "Algorithms & games",
@@ -59,11 +64,12 @@
     {
       "label": "Product delivery",
       "projects": [
+        "Planbar",
         "GoalCoach",
         "PastPort",
         "To-Do"
       ],
-      "count": 3
+      "count": 4
     }
   ],
   "earned_achievements": [

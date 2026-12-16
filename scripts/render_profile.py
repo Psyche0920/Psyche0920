@@ -62,12 +62,12 @@ class Focus:
 
 
 FOCUSES = (
-    Focus("AI workflows", ("GoalCoach", "PastPort")),
-    Focus("Backend & state", ("GoalCoach", "PastPort", "To-Do")),
-    Focus("RAG & tool calling", ("RAG-against-the-machine", "Python_callmemaybe")),
+    Focus("Applied AI", ("Planbar", "GoalCoach", "PastPort", "RAG-against-the-machine", "Python_callmemaybe")),
+    Focus("Data & optimization", ("Data-Track", "Planbar", "Python-fly_in")),
+    Focus("Backend & state", ("Planbar", "GoalCoach", "PastPort", "To-Do")),
     Focus("Algorithms & games", ("push_swap", "python_amazing", "Python-fly_in", "pacman")),
     Focus("Systems & C", ("libft", "ft_printf", "get_next_line", "c_codexion", "born2beroot")),
-    Focus("Product delivery", ("GoalCoach", "PastPort", "To-Do")),
+    Focus("Product delivery", ("Planbar", "GoalCoach", "PastPort", "To-Do")),
 )
 
 
@@ -152,7 +152,7 @@ class Svg:
 <linearGradient id="border"><stop stop-color="{CYAN}"/><stop offset=".5" stop-color="{PURPLE}"/><stop offset="1" stop-color="{LIME}"/></linearGradient>
 <radialGradient id="halo"><stop stop-color="#524389" stop-opacity=".4"/><stop offset="1" stop-color="{BG}" stop-opacity="0"/></radialGradient>
 <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1c2944" stroke-width=".6"/></pattern>
-<style>@keyframes pulse{{0%,100%{{opacity:.35}}50%{{opacity:1}}}} @keyframes orbit{{to{{transform:rotate(360deg)}}}} @keyframes flow{{to{{stroke-dashoffset:-120}}}} .pulse{{animation:pulse 4s ease-in-out infinite}} .flow{{stroke-dasharray:6 12;animation:flow 8s linear infinite}} .orbit{{transform-origin:950px 185px;animation:orbit 40s linear infinite}} @media(prefers-reduced-motion:reduce){{.pulse,.flow,.orbit{{animation:none}}}}</style>
+<style>@keyframes pulse{{0%,100%{{opacity:.35}}50%{{opacity:1}}}} .pulse{{animation:pulse 4s ease-in-out infinite}} @media(prefers-reduced-motion:reduce){{.pulse{{animation:none}}}}</style>
 </defs>
 <rect x="1" y="1" width="{self.width-2}" height="{self.height-2}" rx="22" fill="{BG}" stroke="#293650"/>
 {''.join(self.parts)}</svg>'''
@@ -161,23 +161,18 @@ class Svg:
 @dataclass(frozen=True, slots=True)
 class ProjectCard:
     slug: str
-    number: str
     title: str
     category: str
-    lines: tuple[str, str]
+    subtitle: str
     stack: str
-    status: str
     accent: str
-    motif: str
 
 
 PROJECTS = (
-    ProjectCard("goalcoach", "01", "GoalCoach", "ADAPTIVE LEARNING / TEAM LEAD", ("From a learner goal to a persistent,", "adaptive plan-teach-assess loop."), "PYTHON / PYDANTICAI / FASTAPI / SQLITE", "MVP DEMONSTRATED", CYAN, "loop"),
-    ProjectCard("pastport", "02", "PastPort", "HERITAGE / FRAMEWORK & TEAM LEAD", ("Turn history into play through 3D", "exploration, clues and choices."), "PYTHON / LANGGRAPH / JAVASCRIPT", "PLAYABLE DEMO / PUBLIC SOURCE", CYAN, "diamond"),
-    ProjectCard("todo", "03", "To-Do", "FULL-STACK / WEB APPLICATION", ("A focused task manager with inline", "editing and persistent task storage."), "GO / NUXT / TYPESCRIPT / POSTGRESQL", "DEPLOYED DEMO / PUBLIC SOURCE", PURPLE, "braces"),
-    ProjectCard("pacman", "04", "Pac-Man", "TEAM PROJECT / MODULAR GAME", ("Procedural mazes, ghost behaviour,", "persistent scores and arcade gameplay."), "PYTHON / PYGAME / ALGORITHMS", "COMPLETED / PLAYABLE RELEASE", LIME, "pacman"),
-    ProjectCard("rag", "05", "RAG against the Machine", "RETRIEVAL / LOCAL LLM", ("Codebase question answering with", "BM25 retrieval and local Qwen inference."), "PYTHON / AST / BM25 / QWEN", "IMPLEMENTED & EVALUATED", PURPLE, "search"),
-    ProjectCard("tools", "06", "Call Me Maybe", "FUNCTION CALLING / STRUCTURED OUTPUT", ("Natural language to validated function", "calls through constrained decoding."), "PYTHON / LLM LOGITS / PYDANTIC", "IMPLEMENTED & TESTED", LIME, "braces"),
+    ProjectCard("kaufland", "Kaufland", "01 / LEVEL3 DATA SCIENCE", "Fresh produce forecasting", "PYTHON   /   SCIKIT-LEARN   /   SHAP", CYAN),
+    ProjectCard("planbar", "Planbar", "02 / KI HACKATHON HEILBRONN", "Timetabling & teacher cover", "OR-TOOLS   /   NODE.JS   /   SQLITE", PURPLE),
+    ProjectCard("goalcoach", "GoalCoach", "03 / LEVEL3 AI ENGINEERING", "Adaptive language learning", "PYDANTICAI   /   FASTAPI   /   SQLITE", LIME),
+    ProjectCard("pastport", "PastPort", "04 / KÖK&KOD HACKATHON", "Interactive heritage stories", "LANGGRAPH   /   PYTHON   /   JAVASCRIPT", "#ffba81"),
 )
 
 
@@ -196,44 +191,46 @@ class ProfileRenderer:
         (self.assets / filename).write_text(content, encoding="utf-8")
 
     def hero(self) -> None:
-        s = Svg(1200, 390, "wehan | Applied AI and agentic systems | Heilbronn, Germany")
-        s.add('<rect x="1" y="1" width="1198" height="388" rx="22" fill="url(#grid)"/>')
-        s.add('<ellipse cx="950" cy="180" rx="330" ry="250" fill="url(#halo)"/>')
-        s.text(45, 45, "PSYCHE0920  /  BUILDER PROFILE", 15, CYAN, mono=True)
-        s.text(43, 144, "wehan", 64, INK, 800)
-        s.text(47, 194, "APPLIED AI & AGENTIC SYSTEMS", 26, CYAN, 600)
-        s.text(47, 230, "Product thinking. Working software. Real-world problems.", 20, MUTED)
-        s.line(47, 263, 710, 263)
-        for x, label, color in ((47, "42 HEILBRONN", CYAN), (258, "LEVEL3 AI", PURPLE)):
-            s.rect(x, 286, 188, 37, "#10192c", "#2a3854", 8)
-            s.text(x+94, 310, label, 14, color, 600, "middle", True)
-        s.text(47, 362, "HEILBRONN, DE  //  PYTHON · GO · C · AI & WEB", 14, MUTED, mono=True)
-        s.add(f'<g class="orbit"><circle cx="950" cy="185" r="126" fill="none" stroke="{PURPLE}" stroke-opacity=".5" stroke-dasharray="4 12"/><ellipse cx="950" cy="185" rx="149" ry="61" transform="rotate(40 950 185)" fill="none" stroke="{CYAN}" stroke-opacity=".5"/><circle cx="1076" cy="185" r="5" fill="{LIME}"/></g>')
-        points = ((950,83),(1039,134),(1039,236),(950,287),(861,236),(861,134),(950,185))
-        for i, (x,y) in enumerate(points):
-            for xx,yy in points[i+1:]: s.line(x,y,xx,yy,"#283957")
-        s.add(f'<path class="flow" d="M950 83L1039 134L950 185L861 236L950 287L1039 236L950 185L861 134Z" stroke="{CYAN}" stroke-width="2" fill="none"/>')
-        for i,(x,y) in enumerate(points):
-            s.add(f'<circle class="pulse" cx="{x}" cy="{y}" r="{9 if i==6 else 5}" fill="{CYAN if i%2 else PURPLE}" style="animation-delay:{i/3}s"/>')
-        s.text(950, 345, "IDEA → SYSTEM → PRODUCT", 13, CYAN, anchor="middle", mono=True)
+        s = Svg(1200, 320, "Weijia Han | Applied AI and full-stack engineering | Heilbronn, Germany")
+        s.add('<rect x="1" y="1" width="1198" height="318" rx="22" fill="url(#grid)"/>')
+        s.add('<ellipse cx="971" cy="142" rx="328" ry="254" fill="url(#halo)"/>')
+        s.text(46, 52, "WEHAN   /   PSYCHE0920", 18, CYAN, 600, mono=True)
+        s.text(42, 143, "Weijia Han", 81, INK, 700)
+        s.text(46, 201, "Applied AI & full-stack engineering", 33, INK, 600)
+        s.text(46, 264, "HEILBRONN, DE   /   42 HEILBRONN   +   LEVEL3", 17, MUTED, mono=True)
+        # A mathematical wave field. No sales or usage data are plotted here.
+        for j in range(38):
+            t = j / 37
+            pts = []
+            for k in range(141):
+                u = k / 140
+                x = 627 + 530*u
+                h = math.sin(math.pi*u) ** 1.1
+                y = 209 + 68*t - h*(90 + 75*math.sin(9*u+3*t) + 32*math.cos(17*u-3*t))
+                pts.append(f"{x:.1f},{y:.1f}")
+            c = CYAN if j < 19 else PURPLE
+            s.add(f'<polyline points="{" ".join(pts)}" fill="none" stroke="{c}" stroke-opacity="{0.30+0.55*(1-t):.2f}" stroke-width="1.5"/>')
+            if j in (2, 10, 23, 33):
+                x,y = pts[50+j].split(",")
+                s.add(f'<circle class="pulse" cx="{x}" cy="{y}" r="5" fill="{LIME}" style="animation-delay:-{j/10}s"/>')
         self.save("hero", s)
 
     def snapshot_panel(self) -> None:
         s = Svg(1200, 172, "GitHub snapshot: public repositories, yearly contributions, earned achievements and portfolio focus areas")
-        metrics = ((str(len(self.snapshot.repositories)), "PUBLIC REPOSITORIES", CYAN), (str(self.snapshot.contributions), "CONTRIBUTIONS / YEAR", PURPLE), (f"{len(ACHIEVEMENTS):02}", "EARNED ACHIEVEMENTS", LIME), ("06", "PORTFOLIO FOCUS AREAS", CYAN))
+        metrics = ((str(len(self.snapshot.repositories)), "PUBLIC REPOSITORIES", CYAN), (str(self.snapshot.contributions), "CONTRIBUTIONS / YEAR", PURPLE), (f"{len(ACHIEVEMENTS):02}", "EARNED ACHIEVEMENTS", LIME), (f"{len(FOCUSES):02}", "PORTFOLIO FOCUS AREAS", CYAN))
         for i,(number,label,color) in enumerate(metrics):
             x = 36+i*294
             if i: s.line(x-18, 30, x-18, 119)
             s.text(x, 81, number, 49, color, 700)
             s.text(x, 111, label, 13, MUTED, mono=True)
-        s.text(36, 149, f"GITHUB PUBLIC SNAPSHOT  /  {self.snapshot.captured}  /  Statistics are not a skill rating", 13, MUTED, mono=True)
+        s.text(36, 149, f"GITHUB PUBLIC SNAPSHOT  /  {self.snapshot.captured}  /  Source: public GitHub activity", 13, MUTED, mono=True)
         self.save("snapshot", s)
 
     def radar(self) -> None:
         s = Svg(1200, 535, "Portfolio radar: number of evidenced projects per focus area; language chart: primary language of public source repositories")
         s.text(34, 47, "01 / PORTFOLIO RADAR", 20, CYAN, 600, mono=True)
         s.text(646, 47, "02 / LANGUAGE FOOTPRINT", 20, PURPLE, 600, mono=True)
-        s.text(34, 78, "Breadth of project work, grounded in linked repositories", 16, MUTED)
+        s.text(34, 78, "Project counts by area, including team projects", 16, MUTED)
         s.text(646, 78, "Primary language of public source repositories", 16, MUTED)
         s.line(607, 30, 607, 485)
         cx,cy,radius = 302,282,139
@@ -253,7 +250,7 @@ class ProfileRenderer:
         values=[point(i, radius*len(f.projects)/8) for i,f in enumerate(FOCUSES)]
         s.add('<polygon points="'+' '.join(f'{x:.2f},{y:.2f}' for x,y in values)+f'" fill="{CYAN}" fill-opacity=".16" stroke="{CYAN}" stroke-width="3"/>')
         for x,y in values: s.add(f'<circle class="pulse" cx="{x}" cy="{y}" r="5" fill="{LIME}"/>')
-        s.text(34, 510, "Scale 0–8 projects / categories overlap / not proficiency", 13, MUTED)
+        s.text(34, 510, "Project counts 0–8  /  Categories overlap", 13, MUTED)
         languages=Counter(r.language for r in self.snapshot.repositories if r.language and r.name!="Psyche0920")
         total=sum(languages.values())
         colors=(CYAN,PURPLE,LIME,"#ffb884","#f18dbb")
@@ -271,7 +268,7 @@ class ProfileRenderer:
             y=412+(i//2)*28
             s.add(f'<circle cx="{x}" cy="{y-6}" r="5" fill="{color}"/>')
             s.text(x+16,y,f"{language}  {count}/{total}",17,INK,600)
-        s.text(646,486,"Repository count; not code volume or professional mastery",13,MUTED)
+        s.text(646,486,"Each repository counts once.",13,MUTED)
         s.text(646,510,f"Source: GitHub REST API · {self.snapshot.captured}",12,MUTED)
         self.save("radar-languages",s)
 
@@ -295,22 +292,47 @@ class ProfileRenderer:
         self.save("activity",s)
 
     def card(self, p: ProjectCard) -> None:
-        s=Svg(580,272,p.title+" | "+p.category+" | "+p.status)
-        s.add(f'<path d="M24 1H556" stroke="{p.accent}" stroke-width="2"/>')
-        s.text(26,37,p.number+" / "+p.category,11,p.accent,mono=True)
-        s.text(26,88,p.title,29 if len(p.title)<20 else 26,INK,700)
-        for i,line in enumerate(p.lines): s.text(26,127+i*25,line,17,MUTED)
-        s.text(26,194,p.stack,11,p.accent,mono=True)
-        s.line(26,214,554,214)
-        s.add(f'<circle class="pulse" cx="32" cy="241" r="4" fill="{p.accent}"/>')
-        s.text(45,245,p.status,11,MUTED,mono=True)
-        s.text(548,90,{"loop":"↻","search":"⌕","braces":"{ }","diamond":"◇","pin":"◎","pacman":"◉"}[p.motif],45,p.accent,anchor="end",mono=True)
+        s = Svg(580, 228, p.title+" | "+p.category+" | "+p.subtitle)
+        s.add('<rect x="1" y="1" width="578" height="226" rx="22" fill="url(#grid)"/>')
+        s.add(f'<path d="M25 1H555" stroke="{p.accent}" stroke-width="3"/>')
+        s.text(25, 46, p.category, 16, p.accent, 600, mono=True)
+        s.text(24, 110, p.title, 46, INK, 700)
+        s.text(26, 150, p.subtitle, 21, MUTED, 500)
+        s.text(26, 199, p.stack, 16, p.accent, 500, mono=True)
+        if p.slug == "kaufland":
+            # Diagram only. All coordinates below are decorative.
+            for y in (58,92,126,160):
+                s.line(380,y,553,y)
+            s.add(f'<path d="M382 135L401 107L421 120L440 65L461 92L478 84L496 107L520 70L549 50" fill="none" stroke="{p.accent}" stroke-width="5" stroke-linejoin="round"/>')
+            s.add(f'<path d="M461 92L478 65L496 91L520 53L549 74" fill="none" stroke="{PURPLE}" stroke-dasharray="6 5" stroke-width="4"/>')
+            for x,y in [(440,65),(461,92),(549,50)]:
+                s.add(f'<circle cx="{x}" cy="{y}" r="6" fill="{BG}" stroke="{p.accent}" stroke-width="3"/>')
+        elif p.slug == "planbar":
+            s.rect(391,42,158,124,PANEL,"#4f5876",12)
+            for x in (423,516):
+                s.rect(x,32,8,21,INK,INK,4)
+            s.line(391,66,549,66)
+            for j in range(4):
+                for i in range(5):
+                    color = (p.accent, CYAN, LIME)[j%3] if (i,j) in ((0,0),(2,0),(3,1),(1,2),(4,2),(2,3)) else "#293853"
+                    s.rect(403+28*i,76+21*j,20,13,color,color,3)
+            s.add(f'<circle cx="534" cy="153" r="25" fill="{LIME}"/><path d="M522 152l9 9 15-17" stroke="{BG}" fill="none" stroke-width="5"/>')
+        elif p.slug == "goalcoach":
+            for i,r in enumerate([69,48,27]):
+                s.add(f'<circle cx="470" cy="106" r="{r}" fill="none" stroke="#283752" stroke-width="10"/><circle cx="470" cy="106" r="{r}" fill="none" stroke="{(LIME,CYAN,PURPLE)[i]}" stroke-width="10" stroke-linecap="round" stroke-dasharray="{r*(5-i*.87)} {r*6.29}" transform="rotate(-90 470 106)"/>')
+            s.add(f'<circle class="pulse" cx="470" cy="106" r="7" fill="{INK}"/>')
+        else:
+            for j in range(3):
+                y = 119-28*j
+                s.add(f'<path d="M384 {y}l85-41 85 41-85 41Z" fill="{PANEL}" stroke="{(PURPLE,CYAN,p.accent)[j]}" stroke-width="3"/>')
+            s.add(f'<path d="M417 71l38 16 32-19-20-10 33-15" stroke="{p.accent}" fill="none" stroke-width="4" stroke-dasharray="6 4"/>')
+            s.add(f'<circle class="pulse" cx="500" cy="43" r="7" fill="{LIME}"/>')
         self.save("project-"+p.slug,s)
 
     def journey(self) -> None:
-        s=Svg(1200,224,"Career journey: UNOV UNODC, BIGO, Huawei, 42 Heilbronn, LEVEL3 AI Engineering")
-        s.text(34,43,"04 / FROM PEOPLE & PRODUCTS TO APPLIED AI",20,PURPLE,600,mono=True)
-        milestones=(("2021–22","UNOV / UNODC","Multilingual policy tools"),("2022–23","BIGO LIVE","200+ team / 20+ countries"),("2023","HUAWEI","Digital services delivery"),("2025–NOW","42 HEILBRONN","Software engineering"),("2026","LEVEL3 AI","GoalCoach MVP delivery"))
+        s=Svg(1200,224,"Career journey: UNOV UNODC, BIGO, Huawei, 42 Heilbronn, LEVEL3 AI Engineering and Data Science")
+        s.text(34,43,"FROM PRODUCT DELIVERY TO APPLIED AI",20,PURPLE,600,mono=True)
+        milestones=(("2021–22","UNOV / UNODC","Multilingual policy tools"),("2022–23","BIGO LIVE","200+ team / 20+ countries"),("2023","HUAWEI","Digital services delivery"),("2025–NOW","42 HEILBRONN","Software engineering"),("2026","LEVEL3","AI Engineering + Data Science"))
         s.line(54,107,1119,107,CYAN)
         for i,(year,name,caption) in enumerate(milestones):
             x=54+i*228
@@ -321,9 +343,9 @@ class ProfileRenderer:
         self.save("journey",s)
 
     def stack(self) -> None:
-        s=Svg(1200,203,"Working toolkit: Python, Go, FastAPI, PydanticAI, Nuxt, PostgreSQL, Git, Linux, pytest and TypeScript")
-        s.text(34,42,"TOOLKIT / FROM LOW-LEVEL SYSTEMS TO AGENTIC PRODUCTS",18,CYAN,600,mono=True)
-        tools=(("Py","Python",CYAN),("Go","Go",PURPLE),("API","FastAPI",LIME),("AI","PydanticAI",CYAN),("Vue","Nuxt / Vue",PURPLE),("DB","PostgreSQL",LIME),("G","Git",CYAN),("$","Linux",PURPLE),("✓","pytest",LIME),("TS","TypeScript",CYAN))
+        s=Svg(1200,203,"Tools for modeling, optimization and application development")
+        s.text(34,42,"TOOLS I USE",18,CYAN,600,mono=True)
+        tools=(("Py","Python",CYAN),("Go","Go",PURPLE),("API","FastAPI",LIME),("AI","PydanticAI",CYAN),("Vue","Nuxt / Vue",PURPLE),("DB","PostgreSQL",LIME),("ML","scikit-learn",CYAN),("CP","OR-Tools",PURPLE),("UI","Streamlit",LIME),("TS","TypeScript",CYAN))
         for i,(icon,label,color) in enumerate(tools):
             x,y=34+(i%5)*231,64+(i//5)*62
             s.rect(x,y,210,48,PANEL,"#25344e",10)
@@ -347,12 +369,16 @@ class ProfileRenderer:
         for project in PROJECTS: self.card(project)
         self.button("email","hanweijia.ann@outlook.com",CYAN,330)
         self.button("linkedin","LinkedIn ↗",PURPLE,165)
-        self.button("goalcoach-link","GoalCoach ↗",LIME,175)
+        self.button("case-study","Forecast demo ↗",LIME,210)
         readme_path = ROOT / "README.md"
         if readme_path.exists():
             readme = readme_path.read_text(encoding="utf-8")
             for name, filename in self.files.items():
                 readme = re.sub(rf'src="assets/{re.escape(name)}(?:-[0-9a-f]{{10}})?\.svg"', f'src="assets/{filename}"', readme)
+            referenced = set(re.findall(r'src="assets/([^"]+\.svg)"', readme))
+            mismatched = referenced.symmetric_difference(self.files.values())
+            if mismatched:
+                raise ProfileDataError(f"Check README artwork references: {sorted(mismatched)}")
             readme_path.write_text(readme, encoding="utf-8")
         for path in self.assets.glob("*.svg"):
             managed = any(re.fullmatch(rf"{re.escape(name)}(?:-[0-9a-f]{{10}})?\.svg", path.name) for name in self.files)
@@ -379,7 +405,7 @@ def main() -> None:
     ProfileRenderer(snapshot).run()
     stored={"captured":snapshot.captured,"followers":snapshot.followers,"contributions":snapshot.contributions,"repositories":[{"name":r.name,"language":r.language,"stars":r.stars} for r in snapshot.repositories],"days":[{"date":d.day.isoformat(),"level":d.level} for d in snapshot.days]}
     (ROOT/"data/snapshot.json").write_text(json.dumps(stored,indent=2)+"\n")
-    evidence={"captured":snapshot.captured,"sources":["https://api.github.com/users/Psyche0920","https://api.github.com/users/Psyche0920/repos","https://github.com/users/Psyche0920/contributions"],"public_repositories":len(snapshot.repositories),"yearly_contributions":snapshot.contributions,"followers":snapshot.followers,"radar_unit":"number of linked projects, not a skill score","radar":[{"label":f.label,"projects":list(f.projects),"count":len(f.projects)} for f in FOCUSES],"earned_achievements":list(ACHIEVEMENTS),"achievement_source":"https://github.com/Psyche0920?tab=achievements"}
+    evidence={"captured":snapshot.captured,"sources":["https://api.github.com/users/Psyche0920","https://api.github.com/users/Psyche0920/repos","https://github.com/users/Psyche0920/contributions"],"public_repositories":len(snapshot.repositories),"yearly_contributions":snapshot.contributions,"followers":snapshot.followers,"radar_unit":"distinct projects per area","radar":[{"label":f.label,"projects":list(f.projects),"count":len(f.projects)} for f in FOCUSES],"earned_achievements":list(ACHIEVEMENTS),"achievement_source":"https://github.com/Psyche0920?tab=achievements"}
     (ROOT/"data/evidence.json").write_text(json.dumps(evidence,indent=2)+"\n")
     print(f"Rendered {len(tuple((ROOT/'assets').glob('*.svg')))} profile assets")
 

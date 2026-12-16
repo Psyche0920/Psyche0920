@@ -9,9 +9,9 @@ The portfolio opens with GoalCoach, then covers forecasting, heritage storytelli
 | GoalCoach | Source and demo entry | — |
 | Kaufland | [Data-Track](https://github.com/Psyche0920/Data-Track) includes methods, a synthetic video demonstration and the Parquet profiler. | Original data, notebooks, trained models, results and dashboard |
 | PastPort | Source and demo video | — |
-| Planbar | [A fictional case study](PLANBAR.md) illustrates the scheduling and substitute approval workflow. | Team code and demo environment |
+| Planbar | [Team repository and demo](https://github.com/SinYita/KI-Hackathon-Heilbronn) · [Scheduling case study](PLANBAR.md) | — |
 
-Each project card links directly to the relevant repositories. The lock icon marks a private repository. These links are visible to everyone. Opening a private repository requires existing GitHub access. The profile renderer never fetches either private repository.
+The lock icon marks the original Kaufland repository. The link is visible to everyone, but only collaborators can open it. The profile renderer never accesses that repository.
 
 ## Visual design
 
@@ -23,7 +23,7 @@ The forecast mark is a decorative vector drawing. Its coordinates are independen
 
 - [Snapshot data](data/snapshot.json) comes from public GitHub endpoints. The skyline shows the daily intensity levels GitHub reports. The date on each chart identifies the capture.
 - The language chart counts each public repository with a detected primary language once, excluding this profile.
-- The radar counts distinct projects in each area on a scale of zero to eight. Categories overlap. The public and private versions of Kaufland count together as one project. Planbar counts toward project coverage only.
+- The radar counts distinct projects in each area on a scale of zero to eight. Categories overlap. The public and private versions of Kaufland count together as one project. The project counts include Planbar, which lives in a team repository.
 - [Evidence](data/evidence.json) lists the mappings, source URLs and manually checked achievement names. The project list and achievements require editorial review when they change.
 
 ## Rebuild

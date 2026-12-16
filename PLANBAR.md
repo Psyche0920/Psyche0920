@@ -4,7 +4,7 @@
 
 A teacher calls in sick. A German B1 class starts tomorrow at 09:00. Can the school find cover without changing the room or asking students to reschedule?
 
-This fictional example illustrates how Planbar handles a last-minute schedule change. The team repository and demo environment are private.
+This fictional example illustrates how Planbar handles a last-minute schedule change. [View the demo and source code](https://github.com/SinYita/KI-Hackathon-Heilbronn#readme).
 
 ## A booking can change while a request is open
 

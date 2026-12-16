@@ -49,20 +49,20 @@ I’m **Weijia Han**. I build AI tutors, forecasting models and scheduling softw
 <p>Planbar turns plain-English course requests into timetables and manages teacher substitutions. A CP-SAT solver balances annual teaching loads under staffing and room constraints.</p>
 <p>
 <a href="PLANBAR.md"><img src="assets/action-case-320e5513db.svg" height="30" alt="Read the public Planbar case study" /></a>
-<a href="https://github.com/SinYita/KI-Hackathon-Heilbronn"><img src="assets/action-private-7cd2398e2c.svg" height="30" alt="Planbar private team repository for collaborators" /></a>
+<a href="https://github.com/SinYita/KI-Hackathon-Heilbronn"><img src="assets/action-public-0393a837b6.svg" height="30" alt="Planbar public team repository" /></a>
 </p>
 </td>
 </tr>
 </table>
 
-<sub>The public Kaufland demo uses synthetic data. Only collaborators can open the private repositories.</sub>
+<sub>The Kaufland demo uses synthetic data. Only collaborators can access the original Kaufland repository.</sub>
 
 ## Engineering notes
 
 <details>
-<summary><strong>GoalCoach</strong> · How does the tutor decide when to move on?</summary>
+<summary><strong>GoalCoach</strong> · How do goals and progress shape lessons and reviews?</summary>
 
-Two learners can set the same goal and get different study plans. The planning agent selects concepts based on progress and prerequisites. The teaching agent can offer a hint, a contrasting example or another attempt. Python rules determine mastery from graded practice and spaced recall.
+The planning agent turns a learning goal into a daily plan based on prior knowledge and prerequisites. The teaching agent adapts hints and examples to recurring errors. Graded practice and spaced recall guide what comes next.
 
 | What happens | How the system responds |
 | --- | --- |
@@ -104,15 +104,15 @@ The LangGraph workflow records each completed stage in SQLite. Reviewers can tra
 </details>
 
 <details>
-<summary><strong>Planbar</strong> · What happens when a teacher calls in sick?</summary>
+<summary><strong>Planbar</strong> · How are classes and substitutions scheduled without conflicts?</summary>
 
-Planbar keeps the original time and room fixed and proposes qualified substitutes. If another booking takes the slot before approval, the request stays pending.
+Planbar assigns qualified teachers and available rooms while balancing annual workloads. For substitutions, the class keeps its time and room. If a new booking creates a conflict, the request stays pending.
 
 | Stage | Responsibility |
 | --- | --- |
 | Course request | Staff enter course requirements in plain English or import Excel. The Codex SDK can extract course details. The demo uses a local parser. |
-| Scheduling | OR-Tools CP-SAT enforces teacher qualifications, availability, room bookings and school closures. It favors assignments that bring teachers closer to their annual workload targets. |
-| Cover | The teacher requests cover from one of the suggested substitutes. |
+| Scheduling | OR-Tools CP-SAT rules out clashes and school closures, then favors schedules that bring teachers closer to their annual workload targets. |
+| Cover | The teacher requests cover from a qualified substitute who is free for that slot. |
 | Approval | A substitute accepts. An administrator approves. The server rechecks bookings before saving the change in SQLite and updating both teachers’ workloads. |
 
 [Walk through a last-minute booking conflict](PLANBAR.md) to see why substitute availability must be checked twice.

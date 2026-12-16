@@ -19,8 +19,8 @@ I’m **Weijia Han**. I build AI tutors, forecasting models and scheduling softw
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://goalcoach.ai.studio/"><picture><source media="(max-width: 700px)" srcset="assets/project-goalcoach-mobile-144efb1df2.svg"><img src="assets/project-goalcoach-cb96ffd4af.svg" width="100%" alt="GoalCoach · Adaptive Chinese tutor · PydanticAI, FastAPI and SQLite" /></picture></a>
-<p>I led the team and built the learning loop that turns a learner’s past mistakes into targeted exercises and spaced review.</p>
+<a href="https://goalcoach.ai.studio/"><picture><source media="(max-width: 700px)" srcset="assets/project-goalcoach-mobile-144efb1df2.svg"><img src="assets/project-goalcoach-f57b8b9de0.svg" width="100%" alt="GoalCoach · Adaptive Chinese tutor · PydanticAI, FastAPI and SQLite" /></picture></a>
+<p>GoalCoach adapts Chinese lessons to each learner’s mistakes and schedules reviews.</p>
 <p>
 <a href="https://www.youtube.com/watch?v=Vg15X5R_-MA"><img src="assets/action-demo-c0e0e131d8.svg" height="30" alt="Watch the GoalCoach demo on YouTube" /></a>
 <a href="https://github.com/Psyche0920/GoalCoach"><img src="assets/action-public-0393a837b6.svg" height="30" alt="GoalCoach public repository" /></a>
@@ -28,7 +28,7 @@ I’m **Weijia Han**. I build AI tutors, forecasting models and scheduling softw
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Psyche0920/Data-Track#readme"><picture><source media="(max-width: 700px)" srcset="assets/project-kaufland-mobile-a227009b7a.svg"><img src="assets/project-kaufland-075e4c6612.svg" width="100%" alt="Kaufland · Retail demand forecasting · scikit-learn, SHAP and Streamlit" /></picture></a>
-<p>I backtested shared and store-specific models for fresh produce, then built a dashboard to compare forecast errors by store.</p>
+<p>A dashboard compares how well shared and local models predict fresh produce sales at each store.</p>
 <p>
 <a href="https://github.com/Psyche0920/Data-Track"><img src="assets/action-public-0393a837b6.svg" height="30" alt="Kaufland public repository with synthetic video demo" /></a>
 <a href="https://github.com/Psyche0920/Kaufland-Data-Track"><img src="assets/action-private-7cd2398e2c.svg" height="30" alt="Kaufland private repository for collaborators" /></a>
@@ -38,7 +38,7 @@ I’m **Weijia Han**. I build AI tutors, forecasting models and scheduling softw
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Psyche0920/PastPort#experience"><picture><source media="(max-width: 700px)" srcset="assets/project-pastport-mobile-f9c5dac8da.svg"><img src="assets/project-pastport-bf469d8773.svg" width="100%" alt="PastPort · Interactive 3D heritage · LangGraph, Python and JavaScript" /></picture></a>
-<p>Players explore historic sites in 3D and follow clues in archival photos. I led the team and built the storytelling framework.</p>
+<p>Players explore historic sites in 3D and search archival photos for clues.</p>
 <p>
 <a href="https://drive.google.com/file/d/1m5JBXLTCtL9ITxiZJSNey-Ev8xvFqccy/view"><img src="assets/action-demo-c0e0e131d8.svg" height="30" alt="Watch the PastPort demo on Google Drive" /></a>
 <a href="https://github.com/Psyche0920/PastPort"><img src="assets/action-public-0393a837b6.svg" height="30" alt="PastPort public repository" /></a>
@@ -46,7 +46,7 @@ I’m **Weijia Han**. I build AI tutors, forecasting models and scheduling softw
 </td>
 <td width="50%" valign="top">
 <a href="PLANBAR.md"><picture><source media="(max-width: 700px)" srcset="assets/project-planbar-mobile-bbe3cfa871.svg"><img src="assets/project-planbar-41f52e0f64.svg" width="100%" alt="Planbar · School timetabling · OR-Tools, Node.js and SQLite" /></picture></a>
-<p>When a teacher calls in sick, the scheduler I built finds qualified substitutes and checks for conflicts again at approval.</p>
+<p>Planbar creates class timetables and finds qualified substitutes for absent teachers.</p>
 <p>
 <a href="PLANBAR.md"><img src="assets/action-case-320e5513db.svg" height="30" alt="Read the public Planbar case study" /></a>
 <a href="https://github.com/SinYita/KI-Hackathon-Heilbronn"><img src="assets/action-private-7cd2398e2c.svg" height="30" alt="Planbar private team repository for collaborators" /></a>
@@ -62,7 +62,7 @@ I’m **Weijia Han**. I build AI tutors, forecasting models and scheduling softw
 <details>
 <summary><strong>GoalCoach</strong> · How does the tutor decide when to move on?</summary>
 
-For GoalCoach, our LEVEL3 AI Engineering project, we tracked exposure and recall separately. A learner can finish a flashcard today and forget the word tomorrow. PydanticAI agents adapt the lesson. Python rules determine when the learner has mastered a concept.
+GoalCoach tracks which concepts learners have seen and how well they recall them later. PydanticAI agents adapt the lesson. Python rules determine when a concept counts as mastered.
 
 | What happens | How the system responds |
 | --- | --- |
@@ -77,7 +77,7 @@ For GoalCoach, our LEVEL3 AI Engineering project, we tracked exposure and recall
 <details>
 <summary><strong>Kaufland</strong> · When does a shared model work across stores?</summary>
 
-For the five-week LEVEL3 Data Science project, I tested both approaches on the same dates. I tracked forecast error and bias by store, used SHAP to explain individual predictions and built a Streamlit dashboard for review.
+This five-week LEVEL3 project compares shared and store-specific models on the same test dates. A Streamlit dashboard shows forecast error and bias by store. SHAP explains which features influenced each prediction.
 
 | Decision | Approach |
 | --- | --- |
@@ -95,7 +95,7 @@ For the five-week LEVEL3 Data Science project, I tested both approaches on the s
 <details>
 <summary><strong>PastPort</strong> · How do historical sources become a playable scene?</summary>
 
-In our KÖK&KOD finalist demo, players compare a source photograph with an altered copy to find a clue. We identified the historical subject (Eyne Bey), the separate 3D setting (a scan of Şeker Han) and the fictional characters.
+The Eyne Bey demo uses a 3D scan of Şeker Han as the setting for a fictional story. Players compare a historical photograph with an altered copy to find a clue.
 
 The LangGraph workflow records each completed stage in SQLite. Reviewers can trace evidence and recover interrupted runs.
 
@@ -106,13 +106,13 @@ The LangGraph workflow records each completed stage in SQLite. Reviewers can tra
 <details>
 <summary><strong>Planbar</strong> · What happens when a teacher calls in sick?</summary>
 
-Our team placed second at KI Hackathon Heilbronn with this prototype for language schools.
+Planbar keeps the class time and room fixed while it searches for an available teacher with the right qualifications.
 
 | Stage | Responsibility |
 | --- | --- |
 | Course request | Staff describe a class or import an Excel workbook. The assistant extracts course details. A local parser supports the demo. |
 | Scheduling | The Python solver checks availability, qualifications and closures while balancing teaching loads. |
-| Cover | Planbar keeps the room and time fixed and suggests eligible substitutes. |
+| Cover | The teacher requests cover from one of the suggested substitutes. |
 | Approval | A substitute accepts. An administrator approves. The server rechecks bookings before saving the change in SQLite and updating both teachers’ workloads. |
 
 [Walk through a last-minute booking conflict](PLANBAR.md) to see why substitute availability must be checked twice.

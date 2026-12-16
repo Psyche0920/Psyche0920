@@ -260,7 +260,7 @@ PROJECTS = (
     ProjectCard(
         "goalcoach",
         "GoalCoach",
-        "01 / TEAM LEAD & DEVELOPER",
+        "01 / LEVEL3 AI ENGINEERING",
         "Adaptive Chinese tutor",
         "PydanticAI  ·  FastAPI  ·  SQLite",
         CYAN,

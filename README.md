@@ -19,36 +19,50 @@ I’m **Weijia Han**. I build AI tutors, forecasting models and scheduling softw
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://www.youtube.com/watch?v=Vg15X5R_-MA"><picture><source media="(max-width: 700px)" srcset="assets/project-goalcoach-mobile-144efb1df2.svg"><img src="assets/project-goalcoach-cb96ffd4af.svg" width="100%" alt="GoalCoach · Adaptive Chinese tutor · PydanticAI, FastAPI and SQLite" /></picture></a>
-<p>I led the <strong>GoalCoach</strong> team and built a tutor that adapts to repeated mistakes.</p>
-<p align="center"><strong><a href="https://www.youtube.com/watch?v=Vg15X5R_-MA">Demo</a> · <a href="https://github.com/Psyche0920/GoalCoach">Code</a></strong></p>
+<a href="https://goalcoach.ai.studio/"><picture><source media="(max-width: 700px)" srcset="assets/project-goalcoach-mobile-144efb1df2.svg"><img src="assets/project-goalcoach-cb96ffd4af.svg" width="100%" alt="GoalCoach · Adaptive Chinese tutor · PydanticAI, FastAPI and SQLite" /></picture></a>
+<p>I led the team and built the learning loop that turns a learner’s past mistakes into targeted exercises and spaced review.</p>
+<p>
+<a href="https://www.youtube.com/watch?v=Vg15X5R_-MA"><img src="assets/action-demo-c0e0e131d8.svg" height="30" alt="Watch the GoalCoach demo on YouTube" /></a>
+<a href="https://github.com/Psyche0920/GoalCoach"><img src="assets/action-public-0393a837b6.svg" height="30" alt="GoalCoach public repository" /></a>
+</p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Psyche0920/Data-Track#readme"><picture><source media="(max-width: 700px)" srcset="assets/project-kaufland-mobile-a227009b7a.svg"><img src="assets/project-kaufland-075e4c6612.svg" width="100%" alt="Kaufland · Retail demand forecasting · scikit-learn, SHAP and Streamlit" /></picture></a>
-<p>I compared shared and local <strong>Kaufland</strong> forecasts in Streamlit. The demo uses synthetic data.</p>
-<p align="center"><strong><a href="https://github.com/Psyche0920/Data-Track#readme">Video</a> · <a href="https://github.com/Psyche0920/Data-Track#how-i-evaluated-the-models">Methods</a></strong></p>
+<p>I backtested shared and store-specific models for fresh produce, then built a dashboard to compare forecast errors by store.</p>
+<p>
+<a href="https://github.com/Psyche0920/Data-Track"><img src="assets/action-public-0393a837b6.svg" height="30" alt="Kaufland public repository with synthetic video demo" /></a>
+<a href="https://github.com/Psyche0920/Kaufland-Data-Track"><img src="assets/action-private-7cd2398e2c.svg" height="30" alt="Kaufland private repository for collaborators" /></a>
+</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Psyche0920/PastPort#experience"><picture><source media="(max-width: 700px)" srcset="assets/project-pastport-mobile-f9c5dac8da.svg"><img src="assets/project-pastport-bf469d8773.svg" width="100%" alt="PastPort · Interactive 3D heritage · LangGraph, Python and JavaScript" /></picture></a>
-<p>I led <strong>PastPort</strong> and built the framework that turns historical sources into 3D stories.</p>
-<p align="center"><strong><a href="https://drive.google.com/file/d/1m5JBXLTCtL9ITxiZJSNey-Ev8xvFqccy/view">Demo</a> · <a href="https://github.com/Psyche0920/PastPort">Code</a></strong></p>
+<p>Players explore historic sites in 3D and follow clues in archival photos. I led the team and built the storytelling framework.</p>
+<p>
+<a href="https://drive.google.com/file/d/1m5JBXLTCtL9ITxiZJSNey-Ev8xvFqccy/view"><img src="assets/action-demo-c0e0e131d8.svg" height="30" alt="Watch the PastPort demo on Google Drive" /></a>
+<a href="https://github.com/Psyche0920/PastPort"><img src="assets/action-public-0393a837b6.svg" height="30" alt="PastPort public repository" /></a>
+</p>
 </td>
 <td width="50%" valign="top">
 <a href="PLANBAR.md"><picture><source media="(max-width: 700px)" srcset="assets/project-planbar-mobile-bbe3cfa871.svg"><img src="assets/project-planbar-41f52e0f64.svg" width="100%" alt="Planbar · School timetabling · OR-Tools, Node.js and SQLite" /></picture></a>
-<p>I built <strong>Planbar</strong>’s scheduling and cover workflows. We placed second at KI Hackathon Heilbronn.</p>
-<p align="center"><strong><a href="PLANBAR.md">Case study</a> · <a href="PLANBAR.md#how-a-class-gets-on-the-timetable">Flow</a></strong></p>
+<p>When a teacher calls in sick, the scheduler I built finds qualified substitutes and checks for conflicts again at approval.</p>
+<p>
+<a href="PLANBAR.md"><img src="assets/action-case-320e5513db.svg" height="30" alt="Read the public Planbar case study" /></a>
+<a href="https://github.com/SinYita/KI-Hackathon-Heilbronn"><img src="assets/action-private-7cd2398e2c.svg" height="30" alt="Planbar private team repository for collaborators" /></a>
+</p>
 </td>
 </tr>
 </table>
+
+<sub>The public Kaufland demo uses synthetic data. Only collaborators can open the private repositories.</sub>
 
 ## Engineering notes
 
 <details>
 <summary><strong>GoalCoach</strong> · How does the tutor decide when to move on?</summary>
 
-I led the LEVEL3 AI Engineering team from scoping to demo. A learner can finish a flashcard today and forget the word tomorrow. PydanticAI agents adapt the lesson, while Python rules track exposure and recall separately.
+For GoalCoach, our LEVEL3 AI Engineering project, we tracked exposure and recall separately. A learner can finish a flashcard today and forget the word tomorrow. PydanticAI agents adapt the lesson. Python rules determine when the learner has mastered a concept.
 
 | What happens | How the system responds |
 | --- | --- |
@@ -63,7 +77,7 @@ I led the LEVEL3 AI Engineering team from scoping to demo. A learner can finish 
 <details>
 <summary><strong>Kaufland</strong> · When does a shared model work across stores?</summary>
 
-In this five-week LEVEL3 Data Science project, I backtested both approaches on the same dates. I tracked forecast error and bias by store, used SHAP to explain individual predictions and built a Streamlit dashboard for review.
+For the five-week LEVEL3 Data Science project, I tested both approaches on the same dates. I tracked forecast error and bias by store, used SHAP to explain individual predictions and built a Streamlit dashboard for review.
 
 | Decision | Approach |
 | --- | --- |
@@ -72,7 +86,7 @@ In this five-week LEVEL3 Data Science project, I backtested both approaches on t
 | Replenish a store | Compared a shared model with separate store–product models for three days ahead. |
 | Decide when to retrain | Monitored drift with Wasserstein distance and compared retraining schedules. |
 
-[Methods and video](https://github.com/Psyche0920/Data-Track) · [Public code](https://github.com/Psyche0920/Data-Track#public-code) · [Public Parquet profiler](https://github.com/Psyche0920/Data-Track/blob/main/read_parquet.py)
+[Forecasting strategy](https://github.com/Psyche0920/Data-Track#forecasting-strategy) · [Model evaluation](https://github.com/Psyche0920/Data-Track#how-i-evaluated-the-models) · [Parquet profiler](https://github.com/Psyche0920/Data-Track/blob/main/read_parquet.py)
 
 **Kaufland data is confidential and excluded.** The original notebooks, trained models, forecasts and dashboard remain private. The public video uses only synthetic data.
 
@@ -125,15 +139,6 @@ Our team placed second at KI Hackathon Heilbronn with this prototype for languag
 | **C foundations** | [libft](https://github.com/Psyche0920/libft) · [ft_printf](https://github.com/Psyche0920/ft_printf) · [get_next_line](https://github.com/Psyche0920/get_next_line) |
 | **Systems administration** | [Born2beroot](https://github.com/Psyche0920/born2beroot) |
 | **Python foundations** | [Python Piscine](https://github.com/Psyche0920/python) |
-
-</details>
-
-<details>
-<summary><strong>Private repositories · existing collaborators only</strong></summary>
-
-[Kaufland model development](https://github.com/Psyche0920/Kaufland-Data-Track) · [Planbar team repository](https://github.com/SinYita/KI-Hackathon-Heilbronn)
-
-These links require repository access. GitHub may show a 404 page to other visitors.
 
 </details>
 

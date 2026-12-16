@@ -727,7 +727,41 @@ class ProfileRenderer:
         s.text(48, 30, label, 17, accent, 600)
         self.save(name, s)
 
+    def project_actions(self) -> None:
+        """Render the shared labels once. Each README link has project-specific alt text."""
+        icons = {
+            "demo": (
+                "Watch demo",
+                CYAN,
+                '<circle cx="23" cy="22" r="11"/><path d="M21 17l7 5 -7 5Z" fill="currentColor" stroke="none"/>',
+            ),
+            "public": (
+                "Public repo",
+                CYAN,
+                '<rect x="14" y="11" width="17" height="22" rx="3"/><path d="M14 28h17M19 11v17M23 15h4"/>',
+            ),
+            "private": (
+                "Private repo",
+                MUTED,
+                '<rect x="14" y="20" width="18" height="13" rx="3"/><path d="M18 20v-4a5 5 0 0 1 10 0v4M23 25v3"/>',
+            ),
+            "case": (
+                "Case study",
+                CYAN,
+                '<path d="M15 11h11l6 6v16H15ZM25 11v7h7M19 23h9m-9 5h6"/>',
+            ),
+        }
+        for key, (title, color, icon) in icons.items():
+            s = Svg(166, 44, title)
+            s.rect(1, 1, 164, 42, PANEL, "#405472", 9)
+            s.add(
+                f'<g stroke="{color}" color="{color}" stroke-width="2.1" fill="none" stroke-linejoin="round" stroke-linecap="round">{icon}</g>'
+            )
+            s.text(45, 28, title, 17, INK if key != "private" else MUTED, 600)
+            self.save(f"action-{key}", s)
+
     def run(self) -> None:
+        self.project_actions()
         for compact in (False, True):
             self.hero(compact)
             for project in PROJECTS:
@@ -751,9 +785,9 @@ class ProfileRenderer:
                 rf'\1="assets/{filename}"',
                 text,
             )
-            if count != 1:
+            if count == 0 or (count > 1 and not name.startswith("action-")):
                 raise ProfileDataError(
-                    f"Expected one reference for {name}, found {count}"
+                    f"Unexpected reference count for {name}: {count}"
                 )
         referenced = set(re.findall(r'(?:src|srcset)="assets/([^"]+\.svg)"', text))
         if referenced != set(self.files.values()):

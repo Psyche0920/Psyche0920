@@ -1,6 +1,6 @@
 # Profile design and sources
 
-The portfolio opens with GoalCoach, then covers forecasting, heritage storytelling and school scheduling. Project titles, roles and links also appear as ordinary text so they remain readable on small screens and with images disabled.
+The portfolio opens with GoalCoach, then covers forecasting, heritage storytelling and school scheduling. The project graphics have compact versions. Text descriptions, alternative text and expandable engineering notes keep the projects readable with images disabled.
 
 ## What visitors can access
 
@@ -11,7 +11,7 @@ The portfolio opens with GoalCoach, then covers forecasting, heritage storytelli
 | PastPort | Source and demo video | — |
 | Planbar | [A fictional case study](PLANBAR.md) illustrates the scheduling and substitute approval workflow. | Team code and demo environment |
 
-The collaborator links in the README are visible to everyone. Opening a private repository requires existing GitHub access. The profile renderer never fetches either private repository.
+Each project card links directly to the relevant repositories. The lock icon marks a private repository. These links are visible to everyone. Opening a private repository requires existing GitHub access. The profile renderer never fetches either private repository.
 
 ## Visual design
 

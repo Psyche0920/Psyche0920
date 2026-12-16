@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="203" height="48" viewBox="0 0 203 48" role="img" aria-labelledby="title">
+<title id="title">GoalCoach demo</title>
+<defs>
+<linearGradient id="wave"><stop stop-color="#090e1c" stop-opacity="0"/><stop offset=".18" stop-color="#63e8ed"/><stop offset=".6" stop-color="#ad95ff"/><stop offset=".92" stop-color="#63e8ed"/><stop offset="1" stop-color="#090e1c" stop-opacity="0"/></linearGradient>
+<linearGradient id="mesh" x2="1" y2="1"><stop stop-color="#63e8ed"/><stop offset=".48" stop-color="#567bb6"/><stop offset="1" stop-color="#ad95ff"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#5446af" stop-opacity=".58"/><stop offset=".7" stop-color="#34317e" stop-opacity=".28"/><stop offset="1" stop-color="#090e1c" stop-opacity="0"/></radialGradient>
+<radialGradient id="sphere" cx=".38" cy=".35" r=".7"><stop stop-color="#1b2b50"/><stop offset=".7" stop-color="#0b1532"/><stop offset="1" stop-color="#423876"/></radialGradient>
+<pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#1c2944" stroke-width=".8"/></pattern>
+<style>
+@keyframes pulse{0%,100%{opacity:.09}50%{opacity:.45}}
+@keyframes travel{to{stroke-dashoffset:-100}}
+@keyframes flow{to{stroke-dashoffset:-128}}
+.pulse{animation:pulse 4s ease-in-out infinite}
+.orbit{animation:travel 22s linear infinite}
+.reverse{animation:travel 31s linear infinite reverse}
+.flow{animation:flow 10s linear infinite}
+@media(prefers-reduced-motion:reduce){.pulse,.orbit,.reverse,.flow{animation:none}}
+</style>
+</defs>
+<rect x="1" y="1" width="201" height="46" rx="22" fill="#090e1c" stroke="#293650"/>
+<rect x="1" y="1" width="201" height="46" rx="10" fill="#10192c" stroke="#c4f17b"/><circle cx="27" cy="24" r="11" stroke="#c4f17b" stroke-width="2" fill="none"/><path d="M24 18l9 6 -9 6Z" fill="#c4f17b"/><text x="48" y="30" fill="#c4f17b" font-size="17" font-weight="600" text-anchor="start" font-family="Inter,Helvetica Neue,Arial,sans-serif">GoalCoach demo</text></svg>

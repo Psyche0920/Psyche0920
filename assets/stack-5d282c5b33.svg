@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="244" viewBox="0 0 1200 244" role="img" aria-labelledby="title">
+<title id="title">Python, TypeScript, Go, C, FastAPI, PydanticAI, LangGraph, scikit-learn, OR-Tools, Vue and PostgreSQL</title>
+<defs>
+<linearGradient id="wave"><stop stop-color="#090e1c" stop-opacity="0"/><stop offset=".18" stop-color="#63e8ed"/><stop offset=".6" stop-color="#ad95ff"/><stop offset=".92" stop-color="#63e8ed"/><stop offset="1" stop-color="#090e1c" stop-opacity="0"/></linearGradient>
+<linearGradient id="mesh" x2="1" y2="1"><stop stop-color="#63e8ed"/><stop offset=".48" stop-color="#567bb6"/><stop offset="1" stop-color="#ad95ff"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#5446af" stop-opacity=".58"/><stop offset=".7" stop-color="#34317e" stop-opacity=".28"/><stop offset="1" stop-color="#090e1c" stop-opacity="0"/></radialGradient>
+<radialGradient id="sphere" cx=".38" cy=".35" r=".7"><stop stop-color="#1b2b50"/><stop offset=".7" stop-color="#0b1532"/><stop offset="1" stop-color="#423876"/></radialGradient>
+<pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#1c2944" stroke-width=".8"/></pattern>
+<style>
+@keyframes pulse{0%,100%{opacity:.09}50%{opacity:.45}}
+@keyframes travel{to{stroke-dashoffset:-100}}
+@keyframes flow{to{stroke-dashoffset:-128}}
+.pulse{animation:pulse 4s ease-in-out infinite}
+.orbit{animation:travel 22s linear infinite}
+.reverse{animation:travel 31s linear infinite reverse}
+.flow{animation:flow 10s linear infinite}
+@media(prefers-reduced-motion:reduce){.pulse,.orbit,.reverse,.flow{animation:none}}
+</style>
+</defs>
+<rect x="1" y="1" width="1198" height="242" rx="22" fill="#090e1c" stroke="#293650"/>
+<rect x="1" y="1" width="1198" height="242" rx="21" fill="url(#grid)"/><rect x="36" y="29" width="7" height="17" rx="3" fill="#63e8ed" stroke="#63e8ed"/><text x="67" y="44" fill="#63e8ed" font-size="18" font-weight="600" text-anchor="start" font-family="Consolas,Menlo,monospace">LANGUAGES</text><text x="311" y="44" fill="#edf4ff" font-size="23" font-weight="500" text-anchor="start" font-family="Inter,Helvetica Neue,Arial,sans-serif">Python  ·  TypeScript  ·  Go  ·  C</text><path d="M35,63 L1165,63" stroke="#24304b" fill="none"/><rect x="36" y="82" width="7" height="17" rx="3" fill="#ad95ff" stroke="#ad95ff"/><text x="67" y="97" fill="#ad95ff" font-size="18" font-weight="600" text-anchor="start" font-family="Consolas,Menlo,monospace">AI SYSTEMS</text><text x="311" y="97" fill="#edf4ff" font-size="23" font-weight="500" text-anchor="start" font-family="Inter,Helvetica Neue,Arial,sans-serif">PydanticAI  ·  LangGraph  ·  RAG  ·  Tool calling</text><path d="M35,116 L1165,116" stroke="#24304b" fill="none"/><rect x="36" y="135" width="7" height="17" rx="3" fill="#c4f17b" stroke="#c4f17b"/><text x="67" y="150" fill="#c4f17b" font-size="18" font-weight="600" text-anchor="start" font-family="Consolas,Menlo,monospace">DATA SCIENCE</text><text x="311" y="150" fill="#edf4ff" font-size="23" font-weight="500" text-anchor="start" font-family="Inter,Helvetica Neue,Arial,sans-serif">scikit-learn  ·  SHAP  ·  Streamlit  ·  OR-Tools</text><path d="M35,169 L1165,169" stroke="#24304b" fill="none"/><rect x="36" y="188" width="7" height="17" rx="3" fill="#ffba81" stroke="#ffba81"/><text x="67" y="203" fill="#ffba81" font-size="18" font-weight="600" text-anchor="start" font-family="Consolas,Menlo,monospace">FULL STACK</text><text x="311" y="203" fill="#edf4ff" font-size="23" font-weight="500" text-anchor="start" font-family="Inter,Helvetica Neue,Arial,sans-serif">FastAPI  ·  Node.js  ·  Nuxt  ·  Vue  ·  PostgreSQL</text></svg>

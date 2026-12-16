@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="172" viewBox="0 0 1200 172" role="img" aria-labelledby="title">
+<title id="title">GitHub snapshot: public repositories, yearly contributions, earned achievements and portfolio focus areas</title>
+<defs>
+<linearGradient id="wave"><stop stop-color="#090e1c" stop-opacity="0"/><stop offset=".18" stop-color="#63e8ed"/><stop offset=".6" stop-color="#ad95ff"/><stop offset=".92" stop-color="#63e8ed"/><stop offset="1" stop-color="#090e1c" stop-opacity="0"/></linearGradient>
+<linearGradient id="mesh" x2="1" y2="1"><stop stop-color="#63e8ed"/><stop offset=".48" stop-color="#567bb6"/><stop offset="1" stop-color="#ad95ff"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#5446af" stop-opacity=".58"/><stop offset=".7" stop-color="#34317e" stop-opacity=".28"/><stop offset="1" stop-color="#090e1c" stop-opacity="0"/></radialGradient>
+<radialGradient id="sphere" cx=".38" cy=".35" r=".7"><stop stop-color="#1b2b50"/><stop offset=".7" stop-color="#0b1532"/><stop offset="1" stop-color="#423876"/></radialGradient>
+<pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#1c2944" stroke-width=".8"/></pattern>
+<style>
+@keyframes pulse{0%,100%{opacity:.09}50%{opacity:.45}}
+@keyframes travel{to{stroke-dashoffset:-100}}
+@keyframes flow{to{stroke-dashoffset:-128}}
+.pulse{animation:pulse 4s ease-in-out infinite}
+.orbit{animation:travel 22s linear infinite}
+.reverse{animation:travel 31s linear infinite reverse}
+.flow{animation:flow 10s linear infinite}
+@media(prefers-reduced-motion:reduce){.pulse,.orbit,.reverse,.flow{animation:none}}
+</style>
+</defs>
+<rect x="1" y="1" width="1198" height="170" rx="22" fill="#090e1c" stroke="#293650"/>
+<text x="36" y="81" fill="#63e8ed" font-size="49" font-weight="700" text-anchor="start" font-family="Inter,Helvetica Neue,Arial,sans-serif">16</text><text x="36" y="111" fill="#afc0da" font-size="13" font-weight="400" text-anchor="start" font-family="Consolas,Menlo,monospace">PUBLIC REPOSITORIES</text><path d="M312,30 L312,119" stroke="#26344e" fill="none"/><text x="330" y="81" fill="#ad95ff" font-size="49" font-weight="700" text-anchor="start" font-family="Inter,Helvetica Neue,Arial,sans-serif">403</text><text x="330" y="111" fill="#afc0da" font-size="13" font-weight="400" text-anchor="start" font-family="Consolas,Menlo,monospace">CONTRIBUTIONS / YEAR</text><path d="M606,30 L606,119" stroke="#26344e" fill="none"/><text x="624" y="81" fill="#c4f17b" font-size="49" font-weight="700" text-anchor="start" font-family="Inter,Helvetica Neue,Arial,sans-serif">04</text><text x="624" y="111" fill="#afc0da" font-size="13" font-weight="400" text-anchor="start" font-family="Consolas,Menlo,monospace">EARNED ACHIEVEMENTS</text><path d="M900,30 L900,119" stroke="#26344e" fill="none"/><text x="918" y="81" fill="#63e8ed" font-size="49" font-weight="700" text-anchor="start" font-family="Inter,Helvetica Neue,Arial,sans-serif">06</text><text x="918" y="111" fill="#afc0da" font-size="13" font-weight="400" text-anchor="start" font-family="Consolas,Menlo,monospace">PORTFOLIO FOCUS AREAS</text><text x="36" y="149" fill="#afc0da" font-size="13" font-weight="400" text-anchor="start" font-family="Consolas,Menlo,monospace">GITHUB PUBLIC SNAPSHOT  /  2026-12-16  /  Source: public GitHub activity</text></svg>

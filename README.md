@@ -1,57 +1,44 @@
-<img src="assets/cover-ec57fbbdc7.svg" width="100%" alt="Weijia Han · Applied AI and full-stack engineering · Heilbronn, Germany" />
+<div align="center">
 
-*If I get a word right today, will I still know it next week?*
+<picture><source media="(max-width: 700px)" srcset="assets/hero-mobile-c90b8983be.svg"><img src="assets/hero-0e50e766ed.svg" width="100%" alt="Weijia Han · Applied AI and full-stack engineering · Heilbronn, Germany" /></picture>
 
-I’m **Weijia**, an AI and full-stack developer with a background in interpreting and international product delivery. I led the team behind **GoalCoach**, a Chinese tutor that uses past mistakes to plan the next lesson.
+<p>
+<a href="mailto:hanweijia.ann@outlook.com"><img src="assets/email-77b78dd14b.svg" height="33" alt="Email Weijia Han" /></a>
+<a href="https://www.linkedin.com/in/weijia-han-6162581b5/"><img src="assets/linkedin-9a3fbe660e.svg" height="33" alt="LinkedIn" /></a>
+<a href="https://www.youtube.com/watch?v=Vg15X5R_-MA"><img src="assets/goalcoach-link-dd623a77eb.svg" height="33" alt="Watch the GoalCoach demo on YouTube" /></a>
+</p>
 
-[**Watch GoalCoach ↗**](https://www.youtube.com/watch?v=Vg15X5R_-MA)　 [LinkedIn](https://www.linkedin.com/in/weijia-han-6162581b5/)　 [Email](mailto:hanweijia.ann@outlook.com)
+**[Projects](#selected-projects) · [Notes](#engineering-notes) · [Toolkit](#toolkit) · [About](#about) · [Activity](#activity)**
 
-## Selected work
+</div>
+
+I’m **Weijia Han**, a developer based in **Heilbronn, Germany**. I build AI learning tools, forecasting models and scheduling systems. My earlier work spans product delivery at Huawei, team leadership at BIGO and multilingual projects at UNOV/UNODC.
+
+## Selected projects
 
 <table>
 <tr>
-<td width="35%" valign="middle">
-<a href="https://www.youtube.com/watch?v=Vg15X5R_-MA"><img src="assets/goalcoach-05d2f56928.svg" width="100%" alt="GoalCoach demo · A Chinese study card for 学, to learn" /></a>
+<td width="50%" valign="top">
+<a href="https://www.youtube.com/watch?v=Vg15X5R_-MA"><picture><source media="(max-width: 700px)" srcset="assets/project-goalcoach-mobile-144efb1df2.svg"><img src="assets/project-goalcoach-cb96ffd4af.svg" width="100%" alt="GoalCoach · Adaptive Chinese tutor · PydanticAI, FastAPI and SQLite" /></picture></a>
+<p>I led the <strong>GoalCoach</strong> team and built the learning loop. When a learner repeats a mistake, the tutor changes the exercise.</p>
+<p align="center"><strong><a href="https://www.youtube.com/watch?v=Vg15X5R_-MA">Demo</a> · <a href="https://goalcoach.ai.studio/">Website</a> · <a href="https://github.com/Psyche0920/GoalCoach">Code</a> · <a href="https://github.com/Psyche0920/GoalCoach/blob/main/tests/integration/test_remediation_loop.py">Tests</a></strong></p>
 </td>
-<td width="65%" valign="top">
-<h3>GoalCoach · Adaptive Chinese tutor</h3>
-<p><strong>Team lead &amp; developer</strong> · LEVEL3 AI Engineering</p>
-<p>I built the learning loop. When a learner repeats a mistake, the tutor switches exercises. PydanticAI agents adapt the lesson. Python rules decide when a concept counts as mastered, using review history stored in SQLite.</p>
-<p><a href="https://goalcoach.ai.studio/"><strong>Website</strong></a> · <a href="https://github.com/Psyche0920/GoalCoach">Source</a> · <a href="https://github.com/Psyche0920/GoalCoach/blob/main/tests/integration/test_remediation_loop.py">Learning loop tests</a></p>
-</td>
-</tr>
-<tr>
-<td width="35%" valign="middle">
-<a href="https://github.com/Psyche0920/Data-Track#readme"><img src="assets/kaufland-09db4e6998.svg" width="100%" alt="Kaufland video case study · Original citrus illustration with a decorative trend line" /></a>
-</td>
-<td width="65%" valign="top">
-<h3>Kaufland · Fresh produce forecasting</h3>
-<p><strong>Data science</strong> · Five-week LEVEL3 project</p>
-<p>Should stores share one model? I backtested shared and local gradient boosting models, used SHAP to explain predictions and built a Streamlit dashboard to compare forecast errors by store.</p>
-<p><a href="https://github.com/Psyche0920/Data-Track#readme"><strong>Watch case study · 1:45</strong></a> · <a href="https://github.com/Psyche0920/Data-Track#how-i-evaluated-the-models">Evaluation</a></p>
-<sub>Confidential data excluded. The public demo uses synthetic data.</sub>
+<td width="50%" valign="top">
+<a href="https://github.com/Psyche0920/Data-Track#readme"><picture><source media="(max-width: 700px)" srcset="assets/project-kaufland-mobile-a227009b7a.svg"><img src="assets/project-kaufland-075e4c6612.svg" width="100%" alt="Kaufland · Retail demand forecasting · scikit-learn, SHAP and Streamlit" /></picture></a>
+<p>I built a <strong>Kaufland</strong> dashboard to compare shared and store-specific forecasts. The public demo uses synthetic data.</p>
+<p align="center"><strong><a href="https://github.com/Psyche0920/Data-Track#readme">Video</a> · <a href="https://github.com/Psyche0920/Data-Track#how-i-evaluated-the-models">Methods</a> · <a href="https://github.com/Psyche0920/Data-Track#public-code">Code</a></strong></p>
 </td>
 </tr>
 <tr>
-<td width="35%" valign="middle">
-<a href="https://github.com/Psyche0920/PastPort#experience"><img src="assets/pastport-f9312f4eb8.svg" width="100%" alt="PastPort · An illustrated stone arch opens onto a mountain landscape" /></a>
+<td width="50%" valign="top">
+<a href="https://github.com/Psyche0920/PastPort#experience"><picture><source media="(max-width: 700px)" srcset="assets/project-pastport-mobile-f9c5dac8da.svg"><img src="assets/project-pastport-bf469d8773.svg" width="100%" alt="PastPort · Interactive 3D heritage · LangGraph, Python and JavaScript" /></picture></a>
+<p>I led the <strong>PastPort</strong> team and built a framework that turns historical sources into playable 3D stories with traceable references.</p>
+<p align="center"><strong><a href="https://drive.google.com/file/d/1m5JBXLTCtL9ITxiZJSNey-Ev8xvFqccy/view">Demo</a> · <a href="https://github.com/Psyche0920/PastPort">Code</a> · <a href="https://github.com/Psyche0920/PastPort/blob/main/packages/evidence-sdk/src/pastport_evidence/workflow/graph.py">Workflow</a></strong></p>
 </td>
-<td width="65%" valign="top">
-<h3>PastPort · Interactive heritage stories</h3>
-<p><strong>Team lead &amp; framework developer</strong> · KÖK&amp;KOD finalist</p>
-<p>I led the team and built a framework for turning historical sources into playable 3D stories. Players compare a source photograph with an altered copy to uncover a clue. Reviewers can trace the historical evidence behind the fiction.</p>
-<p><a href="https://drive.google.com/file/d/1m5JBXLTCtL9ITxiZJSNey-Ev8xvFqccy/view"><strong>Watch demo</strong></a> · <a href="https://github.com/Psyche0920/PastPort">Source</a> · <a href="https://github.com/Psyche0920/PastPort/blob/main/packages/evidence-sdk/src/pastport_evidence/workflow/graph.py">LangGraph workflow</a></p>
-</td>
-</tr>
-<tr>
-<td width="35%" valign="middle">
-<a href="PLANBAR.md"><img src="assets/planbar-9f7c3bc0eb.svg" width="100%" alt="Planbar · A confirmed class on a school timetable" /></a>
-</td>
-<td width="65%" valign="top">
-<h3>Planbar · School scheduling</h3>
-<p><strong>2nd place</strong> · KI Hackathon Heilbronn · Team prototype</p>
-<p>I built scheduling and substitute approval workflows. OR-Tools CP-SAT checks teacher qualifications, rooms and availability. If a booking changes while a request is pending, the server checks again before approval to prevent double bookings.</p>
-<p><a href="PLANBAR.md"><strong>Explore the workflow</strong></a> · Private team code</p>
+<td width="50%" valign="top">
+<a href="PLANBAR.md"><picture><source media="(max-width: 700px)" srcset="assets/project-planbar-mobile-bbe3cfa871.svg"><img src="assets/project-planbar-41f52e0f64.svg" width="100%" alt="Planbar · School timetabling · OR-Tools, Node.js and SQLite" /></picture></a>
+<p>I built scheduling and substitute approvals for <strong>Planbar</strong>. Our team placed second at KI Hackathon Heilbronn.</p>
+<p align="center"><strong><a href="PLANBAR.md">Case study</a> · <a href="PLANBAR.md#how-a-class-gets-on-the-timetable">Architecture</a></strong></p>
 </td>
 </tr>
 </table>
@@ -61,11 +48,11 @@ I’m **Weijia**, an AI and full-stack developer with a background in interpreti
 <details>
 <summary><strong>GoalCoach</strong> · How does the tutor decide when to move on?</summary>
 
-A learner can finish a flashcard today and forget the word tomorrow. GoalCoach records exposure immediately and tracks successful recall separately.
+I led the LEVEL3 AI Engineering team from scoping to demo. A learner can finish a flashcard today and forget the word tomorrow. PydanticAI agents adapt the lesson, while Python rules track exposure and recall separately.
 
 | What happens | How the system responds |
 | --- | --- |
-| The learner makes the same mistake twice | The planner schedules targeted practice and chooses an unused exercise when one is available. |
+| The learner makes the same mistake twice | The planner selects a new exercise for the same concept when one is available. |
 | A session ends | SQLite stores progress and error history so the next lesson can pick up where the learner stopped. |
 | The learner recalls the concept over time | The progress tracker requires four successful spaced recalls, evidence on three distinct days and an average review quality of at least 80% to mark mastery. |
 
@@ -76,7 +63,7 @@ A learner can finish a flashcard today and forget the word tomorrow. GoalCoach r
 <details>
 <summary><strong>Kaufland</strong> · When does a shared model work across stores?</summary>
 
-An aggregate error can hide individual stores where a local model performs better. I evaluated both approaches on matching dates and checked error size and direction.
+In this five-week LEVEL3 Data Science project, I backtested both approaches on the same dates. I tracked forecast error and bias by store, used SHAP to explain individual predictions and built a Streamlit dashboard for review.
 
 | Decision | Approach |
 | --- | --- |
@@ -87,14 +74,16 @@ An aggregate error can hide individual stores where a local model performs bette
 
 [Public methods and video](https://github.com/Psyche0920/Data-Track) · [Public Parquet profiler](https://github.com/Psyche0920/Data-Track/blob/main/read_parquet.py)
 
-The original notebooks, training data, model outputs and dashboard remain private. All figures in the public video are synthetic.
+**Kaufland data is confidential and excluded.** The original notebooks, trained models, forecasts and dashboard remain private. The public video uses only synthetic data.
 
 </details>
 
 <details>
 <summary><strong>PastPort</strong> · How do historical sources become a playable scene?</summary>
 
-The team used a scan of Şeker Han as the setting for the Eyne Bey demo. We identified the setting separately from the historical subject and marked fictional characters and plot elements. The evidence workflow records completed processing stages in SQLite so an interrupted run can be reviewed and recovered.
+In our KÖK&KOD finalist demo, players compare a source photograph with an altered copy to find a clue. We identified the historical subject (Eyne Bey), the separate 3D setting (a scan of Şeker Han) and the fictional characters.
+
+The LangGraph workflow records each completed stage in SQLite. Reviewers can trace evidence and recover interrupted runs.
 
 [Explore the scenes](https://github.com/Psyche0920/PastPort#experience) · [Browse releases](https://github.com/Psyche0920/PastPort/releases)
 
@@ -119,7 +108,7 @@ The team used a scan of Şeker Han as the setting for the Eyne Bey demo. We iden
 | Project | Engineering focus |
 | --- | --- |
 | [RAG against the Machine](https://github.com/Psyche0920/RAG-against-the-machine) | Split Python by syntax and documentation by paragraph, then ranked matches with BM25. [Recall@5](https://github.com/Psyche0920/RAG-against-the-machine#performance-analysis) reached **86.0% for documentation** and **59.6% for code** on the project benchmark. |
-| [Call Me Maybe](https://github.com/Psyche0920/Python_callmemaybe) | Selected functions from model logits, [constrained JSON generation](https://github.com/Psyche0920/Python_callmemaybe/blob/main/src/decoder.py) and validated arguments with Pydantic. |
+| [Call Me Maybe](https://github.com/Psyche0920/Python_callmemaybe) | Used model logits to select functions, [constrained decoding](https://github.com/Psyche0920/Python_callmemaybe/blob/main/src/decoder.py) to produce JSON and Pydantic to validate arguments. |
 | [To-Do](https://github.com/Psyche0920/To-Do) | Connected a Nuxt interface to a Go API and PostgreSQL. [Request tests](https://github.com/Psyche0920/To-Do/blob/main/backend/cmd/api/main_test.go) cover invalid input. The [live demo](https://wehan-todo.vercel.app/) is shared, so use sample tasks only. |
 | [Pac-Man](https://github.com/kapustazh/pacman) | Team-built game with procedural mazes, collision handling and persistent high scores in Pygame. [Play](https://kapustazh.itch.io/pac-man) |
 
@@ -138,7 +127,20 @@ The team used a scan of Şeker Han as the setting for the Eyne Bey demo. We iden
 </details>
 
 <details>
-<summary><strong>Toolkit, experience and languages</strong></summary>
+<summary><strong>Private repositories · existing collaborators only</strong></summary>
+
+[Kaufland model development](https://github.com/Psyche0920/Kaufland-Data-Track) · [Planbar team repository](https://github.com/SinYita/KI-Hackathon-Heilbronn)
+
+These links require repository access. GitHub may show a 404 page to other visitors.
+
+</details>
+
+## Toolkit
+
+<img src="assets/stack-5d282c5b33.svg" width="100%" alt="Languages, AI systems, forecasting tools and full-stack development" />
+
+<details>
+<summary><strong>Full toolkit and product experience</strong></summary>
 
 | Area | Experience |
 | --- | --- |
@@ -146,6 +148,15 @@ The team used a scan of Şeker Han as the setting for the Eyne Bey demo. We iden
 | AI applications | PydanticAI, LangGraph, retrieval, tool calling, structured outputs |
 | Software engineering | Python, Go, C, TypeScript, Nuxt, Vue, FastAPI, Node.js, PostgreSQL, SQLite |
 | Product and delivery | Problem discovery, requirements, product architecture, MVP scoping, team leadership and stakeholder coordination |
+
+</details>
+
+## About
+
+<img src="assets/journey-1d6482d2ee.svg" width="100%" alt="From UNOV/UNODC, BIGO LIVE and Huawei to 42 Heilbronn and LEVEL3" />
+
+<details>
+<summary><strong>Experience, education and languages</strong></summary>
 
 - At **42 Heilbronn**, I study software engineering and applied AI (Rank 5). I completed the **LEVEL3 AI Engineering and Data Science** tracks.
 - At **Huawei Digital Power**, I translated training needs into a digital platform and delivered 30+ learning modules.
@@ -156,15 +167,23 @@ I hold an M.A. in Interpreting and a B.A. in Translation. I speak Chinese (nativ
 
 </details>
 
+## Activity
+
+<img src="assets/activity-64ecf56d0c.svg" width="100%" alt="Daily contribution intensity from the public GitHub calendar" />
+
 <details>
-<summary><strong>Private repositories · existing collaborators only</strong></summary>
+<summary><strong>GitHub snapshot, project coverage and achievements</strong></summary>
 
-[Kaufland model development](https://github.com/Psyche0920/Kaufland-Data-Track) · [Planbar team repository](https://github.com/SinYita/KI-Hackathon-Heilbronn)
+<img src="assets/snapshot-69bc195bcc.svg" width="100%" alt="Dated snapshot of public GitHub statistics and portfolio categories" />
 
-These links require repository access. GitHub may show a 404 page to other visitors.
+<img src="assets/radar-languages-7f5a50cfb8.svg" width="100%" alt="Projects by focus area and public repositories by primary language" />
+
+[Quickdraw](https://github.com/Psyche0920?achievement=quickdraw&tab=achievements) · [Pair Extraordinaire](https://github.com/Psyche0920?achievement=pair-extraordinaire&tab=achievements) · [Pull Shark](https://github.com/Psyche0920?achievement=pull-shark&tab=achievements) · [YOLO](https://github.com/Psyche0920?achievement=yolo&tab=achievements)
+
+The charts use a dated public snapshot. The radar counts projects in each area. [Project mapping and sources](data/evidence.json)
 
 </details>
 
 ---
 
-[hanweijia.ann@outlook.com](mailto:hanweijia.ann@outlook.com) · [LinkedIn](https://www.linkedin.com/in/weijia-han-6162581b5/) · [Profile design and activity](DESIGN.md) · [License](LICENSE)
+[hanweijia.ann@outlook.com](mailto:hanweijia.ann@outlook.com) · [LinkedIn](https://www.linkedin.com/in/weijia-han-6162581b5/) · [Design notes](DESIGN.md) · [License](LICENSE)

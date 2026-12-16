@@ -1,4 +1,4 @@
-"""Render a self-contained GitHub portfolio from attributable project evidence."""
+"""Render the optional profile statistics in DESIGN.md from public evidence."""
 from __future__ import annotations
 
 import argparse
@@ -158,24 +158,6 @@ class Svg:
 {''.join(self.parts)}</svg>'''
 
 
-@dataclass(frozen=True, slots=True)
-class ProjectCard:
-    slug: str
-    title: str
-    category: str
-    subtitle: str
-    stack: str
-    accent: str
-
-
-PROJECTS = (
-    ProjectCard("kaufland", "Kaufland", "01 / LEVEL3 DATA SCIENCE", "Fresh produce forecasting", "PYTHON   /   SCIKIT-LEARN   /   SHAP", CYAN),
-    ProjectCard("planbar", "Planbar", "02 / KI HACKATHON HEILBRONN", "Timetabling & teacher cover", "OR-TOOLS   /   NODE.JS   /   SQLITE", PURPLE),
-    ProjectCard("goalcoach", "GoalCoach", "03 / LEVEL3 AI ENGINEERING", "Adaptive language learning", "PYDANTICAI   /   FASTAPI   /   SQLITE", LIME),
-    ProjectCard("pastport", "PastPort", "04 / KÖK&KOD HACKATHON", "Interactive heritage stories", "LANGGRAPH   /   PYTHON   /   JAVASCRIPT", "#ffba81"),
-)
-
-
 class ProfileRenderer:
     def __init__(self, snapshot: Snapshot) -> None:
         self.snapshot = snapshot
@@ -189,31 +171,6 @@ class ProfileRenderer:
         filename = f"{name}-{digest}.svg"
         self.files[name] = filename
         (self.assets / filename).write_text(content, encoding="utf-8")
-
-    def hero(self) -> None:
-        s = Svg(1200, 320, "Weijia Han | Applied AI and full-stack engineering | Heilbronn, Germany")
-        s.add('<rect x="1" y="1" width="1198" height="318" rx="22" fill="url(#grid)"/>')
-        s.add('<ellipse cx="971" cy="142" rx="328" ry="254" fill="url(#halo)"/>')
-        s.text(46, 52, "WEHAN   /   PSYCHE0920", 18, CYAN, 600, mono=True)
-        s.text(42, 143, "Weijia Han", 81, INK, 700)
-        s.text(46, 201, "Applied AI & full-stack engineering", 33, INK, 600)
-        s.text(46, 264, "HEILBRONN, DE   /   42 HEILBRONN   +   LEVEL3", 17, MUTED, mono=True)
-        # A mathematical wave field. No sales or usage data are plotted here.
-        for j in range(38):
-            t = j / 37
-            pts = []
-            for k in range(141):
-                u = k / 140
-                x = 627 + 530*u
-                h = math.sin(math.pi*u) ** 1.1
-                y = 209 + 68*t - h*(90 + 75*math.sin(9*u+3*t) + 32*math.cos(17*u-3*t))
-                pts.append(f"{x:.1f},{y:.1f}")
-            c = CYAN if j < 19 else PURPLE
-            s.add(f'<polyline points="{" ".join(pts)}" fill="none" stroke="{c}" stroke-opacity="{0.30+0.55*(1-t):.2f}" stroke-width="1.5"/>')
-            if j in (2, 10, 23, 33):
-                x,y = pts[50+j].split(",")
-                s.add(f'<circle class="pulse" cx="{x}" cy="{y}" r="5" fill="{LIME}" style="animation-delay:-{j/10}s"/>')
-        self.save("hero", s)
 
     def snapshot_panel(self) -> None:
         s = Svg(1200, 172, "GitHub snapshot: public repositories, yearly contributions, earned achievements and portfolio focus areas")
@@ -291,95 +248,20 @@ class ProfileRenderer:
         for i,c in enumerate(colors): s.rect(1006+i*25,294,18,18,c,c,3)
         self.save("activity",s)
 
-    def card(self, p: ProjectCard) -> None:
-        s = Svg(580, 228, p.title+" | "+p.category+" | "+p.subtitle)
-        s.add('<rect x="1" y="1" width="578" height="226" rx="22" fill="url(#grid)"/>')
-        s.add(f'<path d="M25 1H555" stroke="{p.accent}" stroke-width="3"/>')
-        s.text(25, 46, p.category, 16, p.accent, 600, mono=True)
-        s.text(24, 110, p.title, 46, INK, 700)
-        s.text(26, 150, p.subtitle, 21, MUTED, 500)
-        s.text(26, 199, p.stack, 16, p.accent, 500, mono=True)
-        if p.slug == "kaufland":
-            # Diagram only. All coordinates below are decorative.
-            for y in (58,92,126,160):
-                s.line(380,y,553,y)
-            s.add(f'<path d="M382 135L401 107L421 120L440 65L461 92L478 84L496 107L520 70L549 50" fill="none" stroke="{p.accent}" stroke-width="5" stroke-linejoin="round"/>')
-            s.add(f'<path d="M461 92L478 65L496 91L520 53L549 74" fill="none" stroke="{PURPLE}" stroke-dasharray="6 5" stroke-width="4"/>')
-            for x,y in [(440,65),(461,92),(549,50)]:
-                s.add(f'<circle cx="{x}" cy="{y}" r="6" fill="{BG}" stroke="{p.accent}" stroke-width="3"/>')
-        elif p.slug == "planbar":
-            s.rect(391,42,158,124,PANEL,"#4f5876",12)
-            for x in (423,516):
-                s.rect(x,32,8,21,INK,INK,4)
-            s.line(391,66,549,66)
-            for j in range(4):
-                for i in range(5):
-                    color = (p.accent, CYAN, LIME)[j%3] if (i,j) in ((0,0),(2,0),(3,1),(1,2),(4,2),(2,3)) else "#293853"
-                    s.rect(403+28*i,76+21*j,20,13,color,color,3)
-            s.add(f'<circle cx="534" cy="153" r="25" fill="{LIME}"/><path d="M522 152l9 9 15-17" stroke="{BG}" fill="none" stroke-width="5"/>')
-        elif p.slug == "goalcoach":
-            for i,r in enumerate([69,48,27]):
-                s.add(f'<circle cx="470" cy="106" r="{r}" fill="none" stroke="#283752" stroke-width="10"/><circle cx="470" cy="106" r="{r}" fill="none" stroke="{(LIME,CYAN,PURPLE)[i]}" stroke-width="10" stroke-linecap="round" stroke-dasharray="{r*(5-i*.87)} {r*6.29}" transform="rotate(-90 470 106)"/>')
-            s.add(f'<circle class="pulse" cx="470" cy="106" r="7" fill="{INK}"/>')
-        else:
-            for j in range(3):
-                y = 119-28*j
-                s.add(f'<path d="M384 {y}l85-41 85 41-85 41Z" fill="{PANEL}" stroke="{(PURPLE,CYAN,p.accent)[j]}" stroke-width="3"/>')
-            s.add(f'<path d="M417 71l38 16 32-19-20-10 33-15" stroke="{p.accent}" fill="none" stroke-width="4" stroke-dasharray="6 4"/>')
-            s.add(f'<circle class="pulse" cx="500" cy="43" r="7" fill="{LIME}"/>')
-        self.save("project-"+p.slug,s)
-
-    def journey(self) -> None:
-        s=Svg(1200,224,"Career journey: UNOV UNODC, BIGO, Huawei, 42 Heilbronn, LEVEL3 AI Engineering and Data Science")
-        s.text(34,43,"FROM PRODUCT DELIVERY TO APPLIED AI",20,PURPLE,600,mono=True)
-        milestones=(("2021–22","UNOV / UNODC","Multilingual policy tools"),("2022–23","BIGO LIVE","200+ team / 20+ countries"),("2023","HUAWEI","Digital services delivery"),("2025–NOW","42 HEILBRONN","Software engineering"),("2026","LEVEL3","AI Engineering + Data Science"))
-        s.line(54,107,1119,107,CYAN)
-        for i,(year,name,caption) in enumerate(milestones):
-            x=54+i*228
-            s.add(f'<circle cx="{x}" cy="107" r="6" fill="{CYAN if i%2==0 else PURPLE}"/>')
-            s.text(x-20,84,year,12,CYAN,mono=True)
-            s.text(x-20,150,name,17,INK,700)
-            s.text(x-20,178,caption,12,MUTED)
-        self.save("journey",s)
-
-    def stack(self) -> None:
-        s=Svg(1200,203,"Tools for modeling, optimization and application development")
-        s.text(34,42,"TOOLS I USE",18,CYAN,600,mono=True)
-        tools=(("Py","Python",CYAN),("Go","Go",PURPLE),("API","FastAPI",LIME),("AI","PydanticAI",CYAN),("Vue","Nuxt / Vue",PURPLE),("DB","PostgreSQL",LIME),("ML","scikit-learn",CYAN),("CP","OR-Tools",PURPLE),("UI","Streamlit",LIME),("TS","TypeScript",CYAN))
-        for i,(icon,label,color) in enumerate(tools):
-            x,y=34+(i%5)*231,64+(i//5)*62
-            s.rect(x,y,210,48,PANEL,"#25344e",10)
-            s.text(x+16,y+31,icon,18,color,700,mono=True)
-            s.text(x+64,y+31,label,16,INK,600)
-        self.save("stack",s)
-
-    def button(self,name: str,label: str,accent: str,width: int) -> None:
-        s=Svg(width,48,label)
-        s.rect(1,1,width-2,46,PANEL,accent,10)
-        s.text(width/2,30,label,15,accent,600,"middle",True)
-        self.save(name,s)
-
     def run(self) -> None:
-        self.hero()
         self.snapshot_panel()
         self.radar()
         self.activity()
-        self.journey()
-        self.stack()
-        for project in PROJECTS: self.card(project)
-        self.button("email","hanweijia.ann@outlook.com",CYAN,330)
-        self.button("linkedin","LinkedIn ↗",PURPLE,165)
-        self.button("case-study","Forecast demo ↗",LIME,210)
-        readme_path = ROOT / "README.md"
-        if readme_path.exists():
-            readme = readme_path.read_text(encoding="utf-8")
+        notes_path = ROOT / "DESIGN.md"
+        if notes_path.exists():
+            notes = notes_path.read_text(encoding="utf-8")
             for name, filename in self.files.items():
-                readme = re.sub(rf'src="assets/{re.escape(name)}(?:-[0-9a-f]{{10}})?\.svg"', f'src="assets/{filename}"', readme)
-            referenced = set(re.findall(r'src="assets/([^"]+\.svg)"', readme))
+                notes = re.sub(rf'src="assets/{re.escape(name)}(?:-[0-9a-f]{{10}})?\.svg"', f'src="assets/{filename}"', notes)
+            referenced = set(re.findall(r'src="assets/([^"]+\.svg)"', notes))
             mismatched = referenced.symmetric_difference(self.files.values())
             if mismatched:
-                raise ProfileDataError(f"Check README artwork references: {sorted(mismatched)}")
-            readme_path.write_text(readme, encoding="utf-8")
+                raise ProfileDataError(f"Check design note artwork references: {sorted(mismatched)}")
+            notes_path.write_text(notes, encoding="utf-8")
         for path in self.assets.glob("*.svg"):
             managed = any(re.fullmatch(rf"{re.escape(name)}(?:-[0-9a-f]{{10}})?\.svg", path.name) for name in self.files)
             if managed and path.name not in self.files.values():

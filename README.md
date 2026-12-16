@@ -19,8 +19,8 @@ I’m **Weijia Han**. I build AI tutors, forecasting models and scheduling softw
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://goalcoach.ai.studio/"><picture><source media="(max-width: 700px)" srcset="assets/project-goalcoach-mobile-144efb1df2.svg"><img src="assets/project-goalcoach-f57b8b9de0.svg" width="100%" alt="GoalCoach · Adaptive Chinese tutor · PydanticAI, FastAPI and SQLite" /></picture></a>
-<p>GoalCoach adapts Chinese lessons to each learner’s mistakes and schedules reviews.</p>
+<a href="https://goalcoach.ai.studio/"><picture><source media="(max-width: 700px)" srcset="assets/project-goalcoach-mobile-44547e589b.svg"><img src="assets/project-goalcoach-da6d4d340f.svg" width="100%" alt="GoalCoach · Adaptive language learning · PydanticAI, FastAPI and SQLite" /></picture></a>
+<p>GoalCoach combines multi-agent tutoring with a persistent learner model. It tailors Chinese lessons and spaced reviews to each learner’s goals, mastery and recurring errors.</p>
 <p>
 <a href="https://www.youtube.com/watch?v=Vg15X5R_-MA"><img src="assets/action-demo-c0e0e131d8.svg" height="30" alt="Watch the GoalCoach demo on YouTube" /></a>
 <a href="https://github.com/Psyche0920/GoalCoach"><img src="assets/action-public-0393a837b6.svg" height="30" alt="GoalCoach public repository" /></a>
@@ -28,7 +28,7 @@ I’m **Weijia Han**. I build AI tutors, forecasting models and scheduling softw
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Psyche0920/Data-Track#readme"><picture><source media="(max-width: 700px)" srcset="assets/project-kaufland-mobile-a227009b7a.svg"><img src="assets/project-kaufland-075e4c6612.svg" width="100%" alt="Kaufland · Retail demand forecasting · scikit-learn, SHAP and Streamlit" /></picture></a>
-<p>A dashboard compares how well shared and local models predict fresh produce sales at each store.</p>
+<p>The pipeline backtests shared and store-specific models for fresh produce demand. A dashboard tracks forecast error and bias by store, while SHAP explains individual predictions.</p>
 <p>
 <a href="https://github.com/Psyche0920/Data-Track"><img src="assets/action-public-0393a837b6.svg" height="30" alt="Kaufland public repository with synthetic video demo" /></a>
 <a href="https://github.com/Psyche0920/Kaufland-Data-Track"><img src="assets/action-private-7cd2398e2c.svg" height="30" alt="Kaufland private repository for collaborators" /></a>
@@ -37,16 +37,16 @@ I’m **Weijia Han**. I build AI tutors, forecasting models and scheduling softw
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Psyche0920/PastPort#experience"><picture><source media="(max-width: 700px)" srcset="assets/project-pastport-mobile-f9c5dac8da.svg"><img src="assets/project-pastport-bf469d8773.svg" width="100%" alt="PastPort · Interactive 3D heritage · LangGraph, Python and JavaScript" /></picture></a>
-<p>Players explore historic sites in 3D and search archival photos for clues.</p>
+<a href="https://github.com/Psyche0920/PastPort#experience"><picture><source media="(max-width: 700px)" srcset="assets/project-pastport-mobile-c5354f8576.svg"><img src="assets/project-pastport-d87a014a48.svg" width="100%" alt="PastPort · Immersive 3D storytelling · LangGraph, Python and JavaScript" /></picture></a>
+<p>PastPort turns historical sources into interactive stories set in 3D scans of real places. A LangGraph workflow helps reviewers trace historical claims back to their sources.</p>
 <p>
 <a href="https://drive.google.com/file/d/1m5JBXLTCtL9ITxiZJSNey-Ev8xvFqccy/view"><img src="assets/action-demo-c0e0e131d8.svg" height="30" alt="Watch the PastPort demo on Google Drive" /></a>
 <a href="https://github.com/Psyche0920/PastPort"><img src="assets/action-public-0393a837b6.svg" height="30" alt="PastPort public repository" /></a>
 </p>
 </td>
 <td width="50%" valign="top">
-<a href="PLANBAR.md"><picture><source media="(max-width: 700px)" srcset="assets/project-planbar-mobile-bbe3cfa871.svg"><img src="assets/project-planbar-41f52e0f64.svg" width="100%" alt="Planbar · School timetabling · OR-Tools, Node.js and SQLite" /></picture></a>
-<p>Planbar creates class timetables and finds qualified substitutes for absent teachers.</p>
+<a href="PLANBAR.md"><picture><source media="(max-width: 700px)" srcset="assets/project-planbar-mobile-6af4463c69.svg"><img src="assets/project-planbar-0649b0550f.svg" width="100%" alt="Planbar · AI-assisted scheduling · OR-Tools, Node.js and SQLite" /></picture></a>
+<p>Planbar turns plain-English course requests into timetables and manages teacher substitutions. A CP-SAT solver balances annual teaching loads under staffing and room constraints.</p>
 <p>
 <a href="PLANBAR.md"><img src="assets/action-case-320e5513db.svg" height="30" alt="Read the public Planbar case study" /></a>
 <a href="https://github.com/SinYita/KI-Hackathon-Heilbronn"><img src="assets/action-private-7cd2398e2c.svg" height="30" alt="Planbar private team repository for collaborators" /></a>
@@ -62,22 +62,22 @@ I’m **Weijia Han**. I build AI tutors, forecasting models and scheduling softw
 <details>
 <summary><strong>GoalCoach</strong> · How does the tutor decide when to move on?</summary>
 
-GoalCoach tracks which concepts learners have seen and how well they recall them later. PydanticAI agents adapt the lesson. Python rules determine when a concept counts as mastered.
+Two learners can set the same goal and get different study plans. The planning agent selects concepts based on progress and prerequisites. The teaching agent can offer a hint, a contrasting example or another attempt. Python rules determine mastery from graded practice and spaced recall.
 
 | What happens | How the system responds |
 | --- | --- |
-| The learner makes the same mistake twice | The planner selects a new exercise for the same concept when one is available. |
+| The learner makes the same mistake twice | The system flags the concept for targeted practice. The planner selects a different exercise when one is available. |
 | A session ends | SQLite stores progress and error history so the next lesson can pick up where the learner stopped. |
 | The learner recalls the concept over time | The progress tracker requires four successful spaced recalls, evidence on three distinct days and an average review quality of at least 80% to mark mastery. |
 
-[Website](https://goalcoach.ai.studio/) · [Learning loop tests](https://github.com/Psyche0920/GoalCoach/blob/main/tests/integration/test_remediation_loop.py) · [Progress rules](https://github.com/Psyche0920/GoalCoach/blob/main/src/goalcoach/application/progress_reducer.py) · [Session persistence tests](https://github.com/Psyche0920/GoalCoach/blob/main/tests/integration/test_closed_loop.py)
+[Website](https://goalcoach.ai.studio/) · [Learning loop](https://github.com/Psyche0920/GoalCoach/blob/main/src/goalcoach/application/orchestrator.py) · [Remediation tests](https://github.com/Psyche0920/GoalCoach/blob/main/tests/integration/test_remediation_loop.py) · [Progress rules](https://github.com/Psyche0920/GoalCoach/blob/main/src/goalcoach/application/progress_reducer.py) · [Session persistence tests](https://github.com/Psyche0920/GoalCoach/blob/main/tests/integration/test_closed_loop.py)
 
 </details>
 
 <details>
 <summary><strong>Kaufland</strong> · When does a shared model work across stores?</summary>
 
-This five-week LEVEL3 project compares shared and store-specific models on the same test dates. A Streamlit dashboard shows forecast error and bias by store. SHAP explains which features influenced each prediction.
+This five-week LEVEL3 project tests whether a single gradient boosting model can generalize across stores. Backtests use the same dates for both approaches. The Streamlit dashboard shows where each model overpredicts or underpredicts demand.
 
 | Decision | Approach |
 | --- | --- |
@@ -106,12 +106,12 @@ The LangGraph workflow records each completed stage in SQLite. Reviewers can tra
 <details>
 <summary><strong>Planbar</strong> · What happens when a teacher calls in sick?</summary>
 
-Planbar keeps the class time and room fixed while it searches for an available teacher with the right qualifications.
+Planbar keeps the original time and room fixed and proposes qualified substitutes. If another booking takes the slot before approval, the request stays pending.
 
 | Stage | Responsibility |
 | --- | --- |
-| Course request | Staff describe a class or import an Excel workbook. The assistant extracts course details. A local parser supports the demo. |
-| Scheduling | The Python solver checks availability, qualifications and closures while balancing teaching loads. |
+| Course request | Staff enter course requirements in plain English or import Excel. The Codex SDK can extract course details. The demo uses a local parser. |
+| Scheduling | OR-Tools CP-SAT enforces teacher qualifications, availability, room bookings and school closures. It favors assignments that bring teachers closer to their annual workload targets. |
 | Cover | The teacher requests cover from one of the suggested substitutes. |
 | Approval | A substitute accepts. An administrator approves. The server rechecks bookings before saving the change in SQLite and updating both teachers’ workloads. |
 
